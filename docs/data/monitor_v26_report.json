@@ -1,40 +1,58 @@
 {
   "schema": "rk-user-monitor-v26",
-  "at": "2026-11-29T07:55:44+00:00",
+  "at": "2026-11-29T21:08:57+00:00",
   "processed": 557,
-  "updated_prices": 423,
+  "updated_prices": 398,
   "requested": 1090,
   "blocked_stores": [
     "Rohlík"
   ],
   "statuses": {
     "Rohlík|http_error": 1,
-    "Košík|title_mismatch": 1,
-    "Košík|ok": 423,
-    "Košík|price_unverified": 116,
-    "Košík|http_error": 16
+    "Košík|ok": 398,
+    "Košík|price_unverified": 109,
+    "Košík|http_error": 17,
+    "Košík|title_mismatch": 32
   },
-  "last_price_monitor_at": "2026-11-29T07:55:44+00:00",
+  "last_price_monitor_at": "2026-11-29T21:08:57+00:00",
   "checked_last_6h": 557,
-  "verified_price_last_6h": 423,
+  "verified_price_last_6h": 398,
   "new_drops": [
     {
       "store": "Košík",
-      "url": "https://www.kosik.cz/p803198-paprika-zelena-1-ks",
-      "name": "Paprika zelená, 1 ks",
-      "previous": 23.98,
-      "now": 21.58,
-      "drop_pct": 10.0,
-      "checked_at": "2026-11-29T07:20:20+00:00"
+      "url": "https://www.kosik.cz/p809514-paprika-bila-1-ks",
+      "name": "Paprika bílá, 1 ks",
+      "previous": 8.09,
+      "now": 7.19,
+      "drop_pct": 11.1,
+      "checked_at": "2026-11-29T20:32:57+00:00"
     },
     {
       "store": "Košík",
       "url": "https://www.kosik.cz/p805304-paprika-cervena-kapie-1-ks",
       "name": "Paprika červená kapie, 1 ks",
-      "previous": 10.99,
-      "now": 8.99,
-      "drop_pct": 18.2,
-      "checked_at": "2026-11-29T07:20:29+00:00"
+      "previous": 8.99,
+      "now": 7.99,
+      "drop_pct": 11.1,
+      "checked_at": "2026-11-29T20:33:20+00:00"
+    },
+    {
+      "store": "Košík",
+      "url": "https://www.kosik.cz/p391624-chodura-fitnes-sunka-z-kurecich-prsou-se-snizenym-obsahem-soli-nejvyssi-jakosti-90-masa",
+      "name": "Chodura Fitnes šunka z kuřecích prsou se sníženým obsahem soli, nejvyšší jakosti (90% masa)",
+      "previous": 37.9,
+      "now": 29.9,
+      "drop_pct": 21.1,
+      "checked_at": "2026-11-29T20:56:26+00:00"
+    },
+    {
+      "store": "Košík",
+      "url": "https://www.kosik.cz/p19697-le-co-shaved-kruti-prsni-sunka-85-masa",
+      "name": "Le & Co Shaved Krůtí prsní šunka (85% masa)",
+      "previous": 89.9,
+      "now": 69.9,
+      "drop_pct": 22.2,
+      "checked_at": "2026-11-29T21:06:00+00:00"
     }
   ],
   "remaining_missing": 15
