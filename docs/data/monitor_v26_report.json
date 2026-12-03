@@ -1,247 +1,58 @@
 {
   "schema": "rk-user-monitor-v26",
-  "at": "2026-12-02T02:49:36+00:00",
+  "at": "2026-12-03T07:43:31+00:00",
   "processed": 557,
-  "updated_prices": 399,
+  "updated_prices": 409,
   "requested": 1090,
   "blocked_stores": [
     "Rohlík"
   ],
   "statuses": {
     "Rohlík|http_error": 1,
-    "Košík|ok": 399,
-    "Košík|title_mismatch": 20,
-    "Košík|price_unverified": 120,
+    "Košík|title_mismatch": 4,
+    "Košík|ok": 409,
+    "Košík|price_unverified": 126,
     "Košík|http_error": 17
   },
-  "last_price_monitor_at": "2026-12-02T02:49:36+00:00",
+  "last_price_monitor_at": "2026-12-03T07:43:31+00:00",
   "checked_last_6h": 557,
-  "verified_price_last_6h": 399,
+  "verified_price_last_6h": 409,
   "new_drops": [
     {
       "store": "Košík",
-      "url": "https://www.kosik.cz/p12827-madeta-eidam-jihocesky-platkovy-30",
-      "name": "Madeta Eidam jihočeský plátkový (30%)",
-      "previous": 36.9,
-      "now": 21.9,
-      "drop_pct": 40.7,
-      "checked_at": "2026-12-02T02:09:15+00:00"
+      "url": "https://www.kosik.cz/p191655-moje-maso-bio-veprova-panenka",
+      "name": "Moje Maso BIO vepřová panenka",
+      "previous": 207.97,
+      "now": 191.98,
+      "drop_pct": 7.7,
+      "checked_at": "2026-12-03T07:05:11+00:00"
     },
     {
       "store": "Košík",
-      "url": "https://www.kosik.cz/p12837-madeta-jihocesky-eidam-platky-45",
-      "name": "Madeta Jihočeský Eidam plátky (45%)",
-      "previous": 36.9,
-      "now": 22.9,
-      "drop_pct": 37.9,
-      "checked_at": "2026-12-02T02:09:38+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p243484-madeta-jihocesky-eidam-syr-20-platky",
-      "name": "Madeta Jihočeský Eidam sýr 20%, plátky",
-      "previous": 36.9,
-      "now": 22.9,
-      "drop_pct": 37.9,
-      "checked_at": "2026-12-02T02:09:42+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p13077-madeta-lipanek-jemny-syr-platkovy",
-      "name": "Madeta Lipánek Jemný sýr plátkový",
-      "previous": 36.9,
-      "now": 25.9,
-      "drop_pct": 29.8,
-      "checked_at": "2026-12-02T02:09:47+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p818740-madeta-protein-eidam-platky",
-      "name": "Madeta Protein Eidam plátky",
-      "previous": 36.9,
-      "now": 24.9,
-      "drop_pct": 32.5,
-      "checked_at": "2026-12-02T02:09:52+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p818738-madeta-protein-madeland-platky",
-      "name": "Madeta Protein Madeland plátky",
-      "previous": 36.9,
-      "now": 29.9,
-      "drop_pct": 19.0,
-      "checked_at": "2026-12-02T02:09:56+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p771708-maso-klouda-veprova-krkovice-platky",
-      "name": "Maso Klouda Vepřová krkovice - plátky",
-      "previous": 137.45,
-      "now": 109.95,
-      "drop_pct": 20.0,
-      "checked_at": "2026-12-02T02:10:34+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p819094-metro-chef-mrkev-karotka-prana-1-ks",
-      "name": "Metro Chef Mrkev karotka praná, 1 ks",
-      "previous": 3.73,
-      "now": 3.24,
-      "drop_pct": 13.1,
-      "checked_at": "2026-12-02T02:10:43+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p776516-orion-studentska-pecet-oplatka-s-kakaovou-naplni-macena-v-mlecne-cokolade",
-      "name": "ORION Studentská pečeť Oplatka s kakaovou náplní máčená v mléčné čokoládě",
-      "previous": 19.9,
-      "now": 14.9,
-      "drop_pct": 25.1,
-      "checked_at": "2026-12-02T02:12:24+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p21877-opavia-fidorka-mlecna-s-kokosem-modra",
-      "name": "Opavia Fidorka Mléčná s kokosem, modrá",
-      "previous": 19.9,
-      "now": 14.9,
-      "drop_pct": 25.1,
-      "checked_at": "2026-12-02T02:12:47+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p809514-paprika-bila-1-ks",
-      "name": "Paprika bílá, 1 ks",
-      "previous": 10.79,
-      "now": 8.99,
-      "drop_pct": 16.7,
-      "checked_at": "2026-12-02T02:13:34+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p805304-paprika-cervena-kapie-1-ks",
-      "name": "Paprika červená kapie, 1 ks",
-      "previous": 11.99,
-      "now": 10.99,
-      "drop_pct": 8.3,
-      "checked_at": "2026-12-02T02:13:57+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p20547-ponnath-kapiovy-salam",
-      "name": "Ponnath Kapiový salám",
-      "previous": 29.9,
-      "now": 22.9,
-      "drop_pct": 23.4,
-      "checked_at": "2026-12-02T02:16:56+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p20557-ponnath-zampionovy-salam",
-      "name": "Ponnath Žampionový salám",
-      "previous": 29.9,
-      "now": 22.9,
-      "drop_pct": 23.4,
-      "checked_at": "2026-12-02T02:17:25+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p725872-primas-farmarska-krkovice-na-gril-s-cibulkou",
-      "name": "Primas Farmářská krkovice na gril s cibulkou",
-      "previous": 105.96,
-      "now": 98.01,
-      "drop_pct": 7.5,
-      "checked_at": "2026-12-02T02:17:34+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p681072-rabbit-kureci-stehna-spodni",
-      "name": "Rabbit Kuřecí stehna spodní",
-      "previous": 67.04,
-      "now": 62.64,
-      "drop_pct": 6.6,
-      "checked_at": "2026-12-02T02:19:16+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p817992-rajcata-cherry-ovalna-kyblik",
-      "name": "Rajčata Cherry oválná, kyblík",
-      "previous": 99.9,
-      "now": 89.9,
+      "url": "https://www.kosik.cz/p78217-banan-1-ks",
+      "name": "Banán, 1 ks",
+      "previous": 7.98,
+      "now": 7.18,
       "drop_pct": 10.0,
-      "checked_at": "2026-12-02T02:19:48+00:00"
+      "checked_at": "2026-12-03T07:28:57+00:00"
     },
     {
       "store": "Košík",
-      "url": "https://www.kosik.cz/p181035-selska-kureci-stehna",
-      "name": "Selská kuřecí stehna",
-      "previous": 92.16,
-      "now": 85.81,
-      "drop_pct": 6.9,
-      "checked_at": "2026-12-02T02:22:57+00:00"
+      "url": "https://www.kosik.cz/p78177-chiquita-banan-1-ks",
+      "name": "Chiquita Banán, 1 ks",
+      "previous": 8.99,
+      "now": 8.46,
+      "drop_pct": 5.9,
+      "checked_at": "2026-12-03T07:30:37+00:00"
     },
     {
       "store": "Košík",
-      "url": "https://www.kosik.cz/p823538-vodnanske-kure-kureci-prsa-k-natrhani-sous-vide",
-      "name": "Vodňanské Kuře Kuřecí prsa k natrhání sous vide",
-      "previous": 122.9,
-      "now": 99.9,
-      "drop_pct": 18.7,
-      "checked_at": "2026-12-02T02:27:13+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p192175-zewa-premium-flexisheets-kuchynske-uterky-2vrstve-2-role",
-      "name": "Zewa Premium FlexiSheets kuchyňské utěrky, 2vrstvé, 2 role",
-      "previous": 89.9,
-      "now": 84.9,
-      "drop_pct": 5.6,
-      "checked_at": "2026-12-02T02:28:53+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p740500-flora-gold",
-      "name": "Flora Gold",
-      "previous": 119.9,
-      "now": 49.9,
-      "drop_pct": 58.4,
-      "checked_at": "2026-12-02T02:42:21+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p740498-flora-light",
-      "name": "Flora Light",
-      "previous": 89.9,
-      "now": 49.9,
-      "drop_pct": 44.5,
-      "checked_at": "2026-12-02T02:42:26+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p740504-flora-original",
-      "name": "Flora Original",
-      "previous": 89.9,
-      "now": 49.9,
-      "drop_pct": 44.5,
-      "checked_at": "2026-12-02T02:42:30+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p20107-kostelecke-uzeniny-poctiva-sunka-od-kosti-92-masa",
-      "name": "Kostelecké Uzeniny Poctivá Šunka od kosti (92% masa)",
-      "previous": 39.9,
-      "now": 34.9,
-      "drop_pct": 12.5,
-      "checked_at": "2026-12-02T02:44:54+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p20147-kostelecke-uzeniny-poctivy-vidensky-parek",
-      "name": "Kostelecké Uzeniny Poctivý vídeňský párek",
-      "previous": 79.9,
-      "now": 59.9,
-      "drop_pct": 25.0,
-      "checked_at": "2026-12-02T02:44:58+00:00"
+      "url": "https://www.kosik.cz/p681042-kureci-stehna",
+      "name": "Kuřecí stehna",
+      "previous": 61.15,
+      "now": 42.28,
+      "drop_pct": 30.9,
+      "checked_at": "2026-12-03T07:39:50+00:00"
     }
   ],
   "remaining_missing": 15
