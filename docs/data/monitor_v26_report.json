@@ -1,94 +1,49 @@
 {
   "schema": "rk-user-monitor-v26",
-  "at": "2026-12-04T08:32:08+00:00",
+  "at": "2026-12-04T21:25:26+00:00",
   "processed": 557,
-  "updated_prices": 414,
+  "updated_prices": 410,
   "requested": 1090,
   "blocked_stores": [
     "Rohlík"
   ],
   "statuses": {
     "Rohlík|http_error": 1,
-    "Košík|title_mismatch": 1,
-    "Košík|ok": 414,
-    "Košík|price_unverified": 123,
-    "Košík|http_error": 18
+    "Košík|title_mismatch": 3,
+    "Košík|ok": 410,
+    "Košík|price_unverified": 124,
+    "Košík|http_error": 19
   },
-  "last_price_monitor_at": "2026-12-04T08:32:08+00:00",
+  "last_price_monitor_at": "2026-12-04T21:25:26+00:00",
   "checked_last_6h": 557,
-  "verified_price_last_6h": 414,
+  "verified_price_last_6h": 410,
   "new_drops": [
+    {
+      "store": "Košík",
+      "url": "https://www.kosik.cz/p805304-paprika-cervena-kapie-1-ks",
+      "name": "Paprika červená kapie, 1 ks",
+      "previous": 11.99,
+      "now": 10.99,
+      "drop_pct": 8.3,
+      "checked_at": "2026-12-04T20:50:05+00:00"
+    },
     {
       "store": "Košík",
       "url": "https://www.kosik.cz/p794752-paprika-cervena-1-ks",
       "name": "Paprika červená, 1 ks",
-      "previous": 21.98,
-      "now": 18.98,
-      "drop_pct": 13.6,
-      "checked_at": "2026-12-04T07:57:14+00:00"
+      "previous": 18.98,
+      "now": 16.98,
+      "drop_pct": 10.5,
+      "checked_at": "2026-12-04T20:50:14+00:00"
     },
     {
       "store": "Košík",
-      "url": "https://www.kosik.cz/p789218-president-camembert-delicatesse",
-      "name": "Président Camembert Délicatesse",
-      "previous": 84.9,
-      "now": 69.9,
-      "drop_pct": 17.7,
-      "checked_at": "2026-12-04T08:01:00+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p681102-rabbit-kureci-stehenni-rizek-bez-kuze",
-      "name": "Rabbit Kuřecí stehenní řízek bez kůže",
-      "previous": 121.94,
-      "now": 107.95,
-      "drop_pct": 11.5,
-      "checked_at": "2026-12-04T08:02:09+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p416759-authentic-farmarska-kureci-stehna-spodni-palicky-6ks",
-      "name": "Authentic Farmářská kuřecí stehna spodní - paličky 6ks",
-      "previous": 196.72,
-      "now": 182.32,
-      "drop_pct": 7.3,
-      "checked_at": "2026-12-04T08:15:48+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p97107-chodura-dusena-sunka-excellent-nejvyssi-jakosti-platky-93-masa",
-      "name": "Chodura Dušená šunka Excellent nejvyšší jakosti plátky (93% masa)",
-      "previous": 37.9,
-      "now": 34.9,
-      "drop_pct": 7.9,
-      "checked_at": "2026-12-04T08:19:38+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p471483-chodura-prazska-sunka-nejvyssi-jakosti-96-masa",
-      "name": "Chodura Pražská šunka nejvyšší jakosti (96% masa)",
-      "previous": 39.9,
-      "now": 29.9,
-      "drop_pct": 25.1,
-      "checked_at": "2026-12-04T08:20:33+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p97207-chodura-videnske-parky-se-syrem-80-masa",
-      "name": "Chodura Vídeňské párky se sýrem (80% masa)",
-      "previous": 99.9,
-      "now": 84.9,
-      "drop_pct": 15.0,
-      "checked_at": "2026-12-04T08:20:42+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p794638-citron-1-ks",
-      "name": "Citron, 1 ks",
-      "previous": 9.58,
-      "now": 4.55,
-      "drop_pct": 52.5,
-      "checked_at": "2026-12-04T08:21:23+00:00"
+      "url": "https://www.kosik.cz/p127127-authentic-veprova-krkovice-bez-kosti",
+      "name": "Authentic Vepřová krkovice bez kosti",
+      "previous": 150.74,
+      "now": 137.75,
+      "drop_pct": 8.6,
+      "checked_at": "2026-12-04T21:09:02+00:00"
     }
   ],
   "remaining_missing": 15
