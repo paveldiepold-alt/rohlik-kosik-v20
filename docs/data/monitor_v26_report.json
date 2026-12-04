@@ -1,58 +1,94 @@
 {
   "schema": "rk-user-monitor-v26",
-  "at": "2026-12-03T07:43:31+00:00",
+  "at": "2026-12-04T08:32:08+00:00",
   "processed": 557,
-  "updated_prices": 409,
+  "updated_prices": 414,
   "requested": 1090,
   "blocked_stores": [
     "Rohlík"
   ],
   "statuses": {
     "Rohlík|http_error": 1,
-    "Košík|title_mismatch": 4,
-    "Košík|ok": 409,
-    "Košík|price_unverified": 126,
-    "Košík|http_error": 17
+    "Košík|title_mismatch": 1,
+    "Košík|ok": 414,
+    "Košík|price_unverified": 123,
+    "Košík|http_error": 18
   },
-  "last_price_monitor_at": "2026-12-03T07:43:31+00:00",
+  "last_price_monitor_at": "2026-12-04T08:32:08+00:00",
   "checked_last_6h": 557,
-  "verified_price_last_6h": 409,
+  "verified_price_last_6h": 414,
   "new_drops": [
     {
       "store": "Košík",
-      "url": "https://www.kosik.cz/p191655-moje-maso-bio-veprova-panenka",
-      "name": "Moje Maso BIO vepřová panenka",
-      "previous": 207.97,
-      "now": 191.98,
-      "drop_pct": 7.7,
-      "checked_at": "2026-12-03T07:05:11+00:00"
+      "url": "https://www.kosik.cz/p794752-paprika-cervena-1-ks",
+      "name": "Paprika červená, 1 ks",
+      "previous": 21.98,
+      "now": 18.98,
+      "drop_pct": 13.6,
+      "checked_at": "2026-12-04T07:57:14+00:00"
     },
     {
       "store": "Košík",
-      "url": "https://www.kosik.cz/p78217-banan-1-ks",
-      "name": "Banán, 1 ks",
-      "previous": 7.98,
-      "now": 7.18,
-      "drop_pct": 10.0,
-      "checked_at": "2026-12-03T07:28:57+00:00"
+      "url": "https://www.kosik.cz/p789218-president-camembert-delicatesse",
+      "name": "Président Camembert Délicatesse",
+      "previous": 84.9,
+      "now": 69.9,
+      "drop_pct": 17.7,
+      "checked_at": "2026-12-04T08:01:00+00:00"
     },
     {
       "store": "Košík",
-      "url": "https://www.kosik.cz/p78177-chiquita-banan-1-ks",
-      "name": "Chiquita Banán, 1 ks",
-      "previous": 8.99,
-      "now": 8.46,
-      "drop_pct": 5.9,
-      "checked_at": "2026-12-03T07:30:37+00:00"
+      "url": "https://www.kosik.cz/p681102-rabbit-kureci-stehenni-rizek-bez-kuze",
+      "name": "Rabbit Kuřecí stehenní řízek bez kůže",
+      "previous": 121.94,
+      "now": 107.95,
+      "drop_pct": 11.5,
+      "checked_at": "2026-12-04T08:02:09+00:00"
     },
     {
       "store": "Košík",
-      "url": "https://www.kosik.cz/p681042-kureci-stehna",
-      "name": "Kuřecí stehna",
-      "previous": 61.15,
-      "now": 42.28,
-      "drop_pct": 30.9,
-      "checked_at": "2026-12-03T07:39:50+00:00"
+      "url": "https://www.kosik.cz/p416759-authentic-farmarska-kureci-stehna-spodni-palicky-6ks",
+      "name": "Authentic Farmářská kuřecí stehna spodní - paličky 6ks",
+      "previous": 196.72,
+      "now": 182.32,
+      "drop_pct": 7.3,
+      "checked_at": "2026-12-04T08:15:48+00:00"
+    },
+    {
+      "store": "Košík",
+      "url": "https://www.kosik.cz/p97107-chodura-dusena-sunka-excellent-nejvyssi-jakosti-platky-93-masa",
+      "name": "Chodura Dušená šunka Excellent nejvyšší jakosti plátky (93% masa)",
+      "previous": 37.9,
+      "now": 34.9,
+      "drop_pct": 7.9,
+      "checked_at": "2026-12-04T08:19:38+00:00"
+    },
+    {
+      "store": "Košík",
+      "url": "https://www.kosik.cz/p471483-chodura-prazska-sunka-nejvyssi-jakosti-96-masa",
+      "name": "Chodura Pražská šunka nejvyšší jakosti (96% masa)",
+      "previous": 39.9,
+      "now": 29.9,
+      "drop_pct": 25.1,
+      "checked_at": "2026-12-04T08:20:33+00:00"
+    },
+    {
+      "store": "Košík",
+      "url": "https://www.kosik.cz/p97207-chodura-videnske-parky-se-syrem-80-masa",
+      "name": "Chodura Vídeňské párky se sýrem (80% masa)",
+      "previous": 99.9,
+      "now": 84.9,
+      "drop_pct": 15.0,
+      "checked_at": "2026-12-04T08:20:42+00:00"
+    },
+    {
+      "store": "Košík",
+      "url": "https://www.kosik.cz/p794638-citron-1-ks",
+      "name": "Citron, 1 ks",
+      "previous": 9.58,
+      "now": 4.55,
+      "drop_pct": 52.5,
+      "checked_at": "2026-12-04T08:21:23+00:00"
     }
   ],
   "remaining_missing": 15
