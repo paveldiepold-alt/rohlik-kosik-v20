@@ -1,49 +1,40 @@
 {
   "schema": "rk-user-monitor-v26",
-  "at": "2026-12-04T21:25:26+00:00",
+  "at": "2026-12-05T08:15:25+00:00",
   "processed": 557,
-  "updated_prices": 410,
+  "updated_prices": 412,
   "requested": 1090,
   "blocked_stores": [
     "Rohlík"
   ],
   "statuses": {
     "Rohlík|http_error": 1,
-    "Košík|title_mismatch": 3,
-    "Košík|ok": 410,
+    "Košík|title_mismatch": 1,
+    "Košík|ok": 412,
     "Košík|price_unverified": 124,
     "Košík|http_error": 19
   },
-  "last_price_monitor_at": "2026-12-04T21:25:26+00:00",
+  "last_price_monitor_at": "2026-12-05T08:15:25+00:00",
   "checked_last_6h": 557,
-  "verified_price_last_6h": 410,
+  "verified_price_last_6h": 412,
   "new_drops": [
     {
       "store": "Košík",
-      "url": "https://www.kosik.cz/p805304-paprika-cervena-kapie-1-ks",
-      "name": "Paprika červená kapie, 1 ks",
-      "previous": 11.99,
-      "now": 10.99,
-      "drop_pct": 8.3,
-      "checked_at": "2026-12-04T20:50:05+00:00"
+      "url": "https://www.kosik.cz/p819094-metro-chef-mrkev-karotka-prana-1-ks",
+      "name": "Metro Chef Mrkev karotka praná, 1 ks",
+      "previous": 3.49,
+      "now": 3.24,
+      "drop_pct": 7.2,
+      "checked_at": "2026-12-05T07:37:19+00:00"
     },
     {
       "store": "Košík",
-      "url": "https://www.kosik.cz/p794752-paprika-cervena-1-ks",
-      "name": "Paprika červená, 1 ks",
-      "previous": 18.98,
-      "now": 16.98,
-      "drop_pct": 10.5,
-      "checked_at": "2026-12-04T20:50:14+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p127127-authentic-veprova-krkovice-bez-kosti",
-      "name": "Authentic Vepřová krkovice bez kosti",
-      "previous": 150.74,
-      "now": 137.75,
-      "drop_pct": 8.6,
-      "checked_at": "2026-12-04T21:09:02+00:00"
+      "url": "https://www.kosik.cz/p78217-banan-1-ks",
+      "name": "Banán, 1 ks",
+      "previous": 8.78,
+      "now": 7.58,
+      "drop_pct": 13.7,
+      "checked_at": "2026-12-05T08:01:04+00:00"
     }
   ],
   "remaining_missing": 15
