@@ -1,48 +1,94 @@
 {
   "schema": "rk-user-monitor-v26",
-  "at": "2026-12-06T21:04:54+00:00",
+  "at": "2026-12-07T08:37:51+00:00",
   "processed": 557,
-  "updated_prices": 410,
+  "updated_prices": 411,
   "requested": 1090,
   "blocked_stores": [
     "Rohlík"
   ],
   "statuses": {
     "Rohlík|http_error": 1,
-    "Košík|ok": 410,
-    "Košík|price_unverified": 127,
+    "Košík|title_mismatch": 3,
+    "Košík|ok": 411,
+    "Košík|price_unverified": 123,
     "Košík|http_error": 19
   },
-  "last_price_monitor_at": "2026-12-06T21:04:54+00:00",
+  "last_price_monitor_at": "2026-12-07T08:37:51+00:00",
   "checked_last_6h": 557,
-  "verified_price_last_6h": 410,
+  "verified_price_last_6h": 411,
   "new_drops": [
     {
       "store": "Košík",
-      "url": "https://www.kosik.cz/p819094-metro-chef-mrkev-karotka-prana-1-ks",
-      "name": "Metro Chef Mrkev karotka praná, 1 ks",
-      "previous": 3.49,
-      "now": 3.24,
-      "drop_pct": 7.2,
-      "checked_at": "2026-12-06T20:27:06+00:00"
+      "url": "https://www.kosik.cz/p327284-metro-chef-veprova-krkovice-bez-kosti",
+      "name": "Metro Chef Vepřová krkovice bez kosti",
+      "previous": 191.0,
+      "now": 179.31,
+      "drop_pct": 6.1,
+      "checked_at": "2026-12-07T07:59:24+00:00"
     },
     {
       "store": "Košík",
-      "url": "https://www.kosik.cz/p809514-paprika-bila-1-ks",
-      "name": "Paprika bílá, 1 ks",
-      "previous": 9.89,
-      "now": 8.09,
-      "drop_pct": 18.2,
-      "checked_at": "2026-12-06T20:29:52+00:00"
+      "url": "https://www.kosik.cz/p802840-metro-chef-veprova-panenka-bez-retizku",
+      "name": "Metro Chef Vepřová panenka bez řetízku",
+      "previous": 135.15,
+      "now": 103.95,
+      "drop_pct": 23.1,
+      "checked_at": "2026-12-07T07:59:34+00:00"
     },
     {
       "store": "Košík",
-      "url": "https://www.kosik.cz/p78177-chiquita-banan-1-ks",
-      "name": "Chiquita Banán, 1 ks",
-      "previous": 9.52,
-      "now": 8.99,
-      "drop_pct": 5.6,
-      "checked_at": "2026-12-06T20:52:18+00:00"
+      "url": "https://www.kosik.cz/p805304-paprika-cervena-kapie-1-ks",
+      "name": "Paprika červená kapie, 1 ks",
+      "previous": 10.99,
+      "now": 9.99,
+      "drop_pct": 9.1,
+      "checked_at": "2026-12-07T08:02:27+00:00"
+    },
+    {
+      "store": "Košík",
+      "url": "https://www.kosik.cz/p20517-ponnath-debrecinske-parky-85-masa",
+      "name": "Ponnath Debrecínské párky (85% masa)",
+      "previous": 69.9,
+      "now": 59.9,
+      "drop_pct": 14.3,
+      "checked_at": "2026-12-07T08:05:16+00:00"
+    },
+    {
+      "store": "Košík",
+      "url": "https://www.kosik.cz/p721238-president-brie",
+      "name": "Président Brie",
+      "previous": 64.9,
+      "now": 49.9,
+      "drop_pct": 23.1,
+      "checked_at": "2026-12-07T08:06:07+00:00"
+    },
+    {
+      "store": "Košík",
+      "url": "https://www.kosik.cz/p814284-rajcata-cherry-oranzova-kerikova-vanicka",
+      "name": "Rajčata Cherry oranžová keříková, vanička",
+      "previous": 149.9,
+      "now": 129.9,
+      "drop_pct": 13.3,
+      "checked_at": "2026-12-07T08:08:11+00:00"
+    },
+    {
+      "store": "Košík",
+      "url": "https://www.kosik.cz/p78217-banan-1-ks",
+      "name": "Banán, 1 ks",
+      "previous": 7.98,
+      "now": 7.58,
+      "drop_pct": 5.0,
+      "checked_at": "2026-12-07T08:23:18+00:00"
+    },
+    {
+      "store": "Košík",
+      "url": "https://www.kosik.cz/p813260-chodura-pivni-salam-se-syrem",
+      "name": "Chodura Pivní salám se sýrem",
+      "previous": 29.9,
+      "now": 23.9,
+      "drop_pct": 20.1,
+      "checked_at": "2026-12-07T08:25:58+00:00"
     }
   ],
   "remaining_missing": 15
