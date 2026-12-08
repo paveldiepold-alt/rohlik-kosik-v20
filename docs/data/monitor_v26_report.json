@@ -1,49 +1,103 @@
 {
   "schema": "rk-user-monitor-v26",
-  "at": "2026-12-08T02:34:05+00:00",
+  "at": "2026-12-08T18:51:10+00:00",
   "processed": 557,
-  "updated_prices": 409,
+  "updated_prices": 406,
   "requested": 1090,
   "blocked_stores": [
     "Rohlík"
   ],
   "statuses": {
     "Rohlík|http_error": 1,
-    "Košík|title_mismatch": 3,
-    "Košík|ok": 409,
+    "Košík|title_mismatch": 5,
+    "Košík|ok": 406,
     "Košík|price_unverified": 125,
-    "Košík|http_error": 19
+    "Košík|http_error": 20
   },
-  "last_price_monitor_at": "2026-12-08T02:34:05+00:00",
+  "last_price_monitor_at": "2026-12-08T18:51:10+00:00",
   "checked_last_6h": 557,
-  "verified_price_last_6h": 409,
+  "verified_price_last_6h": 406,
   "new_drops": [
     {
       "store": "Košík",
-      "url": "https://www.kosik.cz/p731920-zewa-almond-milk-vlhceny-toaletni-papir",
-      "name": "Zewa Almond Milk vlhčený toaletní papír",
-      "previous": 99.9,
-      "now": 69.9,
-      "drop_pct": 30.0,
-      "checked_at": "2026-12-08T02:12:59+00:00"
+      "url": "https://www.kosik.cz/p106337-masna-rosovice-hovezi-svickova",
+      "name": "Masna Rosovice Hovězí svíčková",
+      "previous": 929.85,
+      "now": 830.67,
+      "drop_pct": 10.7,
+      "checked_at": "2026-12-08T18:12:28+00:00"
     },
     {
       "store": "Košík",
-      "url": "https://www.kosik.cz/p731922-zewa-sensitive-vlhceny-toaletni-papir",
-      "name": "Zewa Sensitive vlhčený toaletní papír",
-      "previous": 99.9,
-      "now": 69.9,
-      "drop_pct": 30.0,
-      "checked_at": "2026-12-08T02:13:51+00:00"
+      "url": "https://www.kosik.cz/p819094-metro-chef-mrkev-karotka-prana-1-ks",
+      "name": "Metro Chef Mrkev karotka praná, 1 ks",
+      "previous": 3.49,
+      "now": 3.24,
+      "drop_pct": 7.2,
+      "checked_at": "2026-12-08T18:12:42+00:00"
     },
     {
       "store": "Košík",
-      "url": "https://www.kosik.cz/p78177-chiquita-banan-1-ks",
-      "name": "Chiquita Banán, 1 ks",
-      "previous": 10.05,
-      "now": 9.52,
-      "drop_pct": 5.3,
-      "checked_at": "2026-12-08T02:21:25+00:00"
+      "url": "https://www.kosik.cz/p805304-paprika-cervena-kapie-1-ks",
+      "name": "Paprika červená kapie, 1 ks",
+      "previous": 9.99,
+      "now": 8.99,
+      "drop_pct": 10.0,
+      "checked_at": "2026-12-08T18:15:53+00:00"
+    },
+    {
+      "store": "Košík",
+      "url": "https://www.kosik.cz/p794752-paprika-cervena-1-ks",
+      "name": "Paprika červená, 1 ks",
+      "previous": 21.98,
+      "now": 18.98,
+      "drop_pct": 13.6,
+      "checked_at": "2026-12-08T18:16:02+00:00"
+    },
+    {
+      "store": "Košík",
+      "url": "https://www.kosik.cz/p681102-rabbit-kureci-stehenni-rizek-bez-kuze",
+      "name": "Rabbit Kuřecí stehenní řízek bez kůže",
+      "previous": 109.95,
+      "now": 101.95,
+      "drop_pct": 7.3,
+      "checked_at": "2026-12-08T18:20:59+00:00"
+    },
+    {
+      "store": "Košík",
+      "url": "https://www.kosik.cz/p6147-tento-complex-3v1-papirove-uterky-1-role",
+      "name": "Tento Complex 3v1 papírové utěrky, 1 role",
+      "previous": 149.9,
+      "now": 99.9,
+      "drop_pct": 33.4,
+      "checked_at": "2026-12-08T18:27:23+00:00"
+    },
+    {
+      "store": "Košík",
+      "url": "https://www.kosik.cz/p6017-tento-papirove-uterky-strong-3vrstve-2-role",
+      "name": "Tento Papírové utěrky Strong 3vrstvé, 2 role",
+      "previous": 84.9,
+      "now": 54.9,
+      "drop_pct": 35.3,
+      "checked_at": "2026-12-08T18:27:37+00:00"
+    },
+    {
+      "store": "Košík",
+      "url": "https://www.kosik.cz/p78217-banan-1-ks",
+      "name": "Banán, 1 ks",
+      "previous": 8.78,
+      "now": 7.18,
+      "drop_pct": 18.2,
+      "checked_at": "2026-12-08T18:36:41+00:00"
+    },
+    {
+      "store": "Košík",
+      "url": "https://www.kosik.cz/p681042-kureci-stehna",
+      "name": "Kuřecí stehna",
+      "previous": 58.75,
+      "now": 53.96,
+      "drop_pct": 8.2,
+      "checked_at": "2026-12-08T18:47:29+00:00"
     }
   ],
   "remaining_missing": 15
