@@ -1,17 +1,13 @@
 {
   "schema": "rk-v27-category-probe",
-  "at": "2026-12-09T04:23:58+00:00",
+  "at": "2026-12-09T21:25:45+00:00",
   "total": 1090,
   "source_generated_at": "2026-10-21T14:12:55+00:00",
   "selected_initial": 0,
   "attempted": 0,
   "blocked_stores": [],
-  "preexisting_shop_backoffs": [
-    "Rohlík"
-  ],
-  "shop_backoff_until": {
-    "Rohlík": "2026-12-09T18:51:52+00:00"
-  },
+  "preexisting_shop_backoffs": [],
+  "shop_backoff_until": {},
   "statuses": {},
   "still_without_category": 13,
   "still_needing_probe": 4,
