@@ -1,58 +1,76 @@
 {
   "schema": "rk-user-monitor-v26",
-  "at": "2026-12-10T15:01:10+00:00",
+  "at": "2026-12-11T09:50:40+00:00",
   "processed": 557,
-  "updated_prices": 432,
+  "updated_prices": 433,
   "requested": 1090,
   "blocked_stores": [
     "Rohlík"
   ],
   "statuses": {
     "Rohlík|http_error": 1,
-    "Košík|ok": 432,
     "Košík|title_mismatch": 1,
-    "Košík|price_unverified": 103,
+    "Košík|ok": 433,
+    "Košík|price_unverified": 102,
     "Košík|http_error": 20
   },
-  "last_price_monitor_at": "2026-12-10T15:01:10+00:00",
+  "last_price_monitor_at": "2026-12-11T09:50:40+00:00",
   "checked_last_6h": 557,
-  "verified_price_last_6h": 432,
+  "verified_price_last_6h": 433,
   "new_drops": [
     {
       "store": "Košík",
-      "url": "https://www.kosik.cz/p811774-lenor-unstoppables-perlicky-fresh-735-g",
-      "name": "Lenor Unstoppables Perličky Fresh (735 g)",
-      "previous": 499.0,
-      "now": 464.0,
-      "drop_pct": 7.0,
-      "checked_at": "2026-12-10T14:19:32+00:00"
+      "url": "https://www.kosik.cz/p805304-paprika-cervena-kapie-1-ks",
+      "name": "Paprika červená kapie, 1 ks",
+      "previous": 11.99,
+      "now": 9.49,
+      "drop_pct": 20.9,
+      "checked_at": "2026-12-11T09:15:47+00:00"
     },
     {
       "store": "Košík",
-      "url": "https://www.kosik.cz/p681102-rabbit-kureci-stehenni-rizek-bez-kuze",
-      "name": "Rabbit Kuřecí stehenní řízek bez kůže",
-      "previous": 76.45,
-      "now": 70.45,
-      "drop_pct": 7.8,
-      "checked_at": "2026-12-10T14:31:20+00:00"
+      "url": "https://www.kosik.cz/p794752-paprika-cervena-1-ks",
+      "name": "Paprika červená, 1 ks",
+      "previous": 22.98,
+      "now": 18.98,
+      "drop_pct": 17.4,
+      "checked_at": "2026-12-11T09:15:56+00:00"
+    },
+    {
+      "store": "Košík",
+      "url": "https://www.kosik.cz/p803200-paprika-zluta-1-ks",
+      "name": "Paprika žlutá, 1 ks",
+      "previous": 19.98,
+      "now": 18.98,
+      "drop_pct": 5.0,
+      "checked_at": "2026-12-11T09:16:01+00:00"
+    },
+    {
+      "store": "Košík",
+      "url": "https://www.kosik.cz/p78217-banan-1-ks",
+      "name": "Banán, 1 ks",
+      "previous": 8.38,
+      "now": 6.78,
+      "drop_pct": 19.1,
+      "checked_at": "2026-12-11T09:36:22+00:00"
     },
     {
       "store": "Košík",
       "url": "https://www.kosik.cz/p78177-chiquita-banan-1-ks",
       "name": "Chiquita Banán, 1 ks",
-      "previous": 11.11,
-      "now": 10.05,
-      "drop_pct": 9.5,
-      "checked_at": "2026-12-10T14:48:30+00:00"
+      "previous": 10.05,
+      "now": 8.99,
+      "drop_pct": 10.5,
+      "checked_at": "2026-12-11T09:38:01+00:00"
     },
     {
       "store": "Košík",
-      "url": "https://www.kosik.cz/p795400-kral-syru-hermelin-zeleny-pepr-2-x-120g",
-      "name": "Král Sýrů Hermelín Zelený pepř 2 x 120g",
-      "previous": 109.9,
-      "now": 89.9,
-      "drop_pct": 18.2,
-      "checked_at": "2026-12-10T14:56:56+00:00"
+      "url": "https://www.kosik.cz/p794638-citron-1-ks",
+      "name": "Citron, 1 ks",
+      "previous": 5.19,
+      "now": 4.39,
+      "drop_pct": 15.4,
+      "checked_at": "2026-12-11T09:39:59+00:00"
     }
   ],
   "remaining_missing": 15
