@@ -1,327 +1,76 @@
 {
   "schema": "rk-user-monitor-v26",
-  "at": "2026-12-16T06:34:36+00:00",
+  "at": "2026-12-16T17:46:10+00:00",
   "processed": 557,
-  "updated_prices": 409,
+  "updated_prices": 403,
   "requested": 1090,
   "blocked_stores": [
     "Rohlík"
   ],
   "statuses": {
     "Rohlík|http_error": 1,
-    "Košík|ok": 409,
+    "Košík|ok": 403,
     "Košík|price_unverified": 127,
-    "Košík|http_error": 20
+    "Košík|http_error": 21,
+    "Košík|title_mismatch": 5
   },
-  "last_price_monitor_at": "2026-12-16T06:34:36+00:00",
+  "last_price_monitor_at": "2026-12-16T17:46:10+00:00",
   "checked_last_6h": 557,
-  "verified_price_last_6h": 409,
+  "verified_price_last_6h": 403,
   "new_drops": [
     {
       "store": "Košík",
-      "url": "https://www.kosik.cz/p191655-moje-maso-bio-veprova-panenka",
-      "name": "Moje Maso BIO vepřová panenka",
-      "previous": 191.98,
-      "now": 149.48,
-      "drop_pct": 22.1,
-      "checked_at": "2026-12-16T05:57:13+00:00"
+      "url": "https://www.kosik.cz/p819094-metro-chef-mrkev-karotka-prana-1-ks",
+      "name": "Metro Chef Mrkev karotka praná, 1 ks",
+      "previous": 3.49,
+      "now": 2.99,
+      "drop_pct": 14.3,
+      "checked_at": "2026-12-16T17:07:54+00:00"
     },
     {
       "store": "Košík",
-      "url": "https://www.kosik.cz/p799672-paprika-cervena-kapie-vanicka",
-      "name": "Paprika červená kapie, vanička",
-      "previous": 74.9,
-      "now": 69.9,
-      "drop_pct": 6.7,
-      "checked_at": "2026-12-16T06:00:04+00:00"
+      "url": "https://www.kosik.cz/p809514-paprika-bila-1-ks",
+      "name": "Paprika bílá, 1 ks",
+      "previous": 9.89,
+      "now": 8.99,
+      "drop_pct": 9.1,
+      "checked_at": "2026-12-16T17:10:42+00:00"
     },
     {
       "store": "Košík",
-      "url": "https://www.kosik.cz/p803200-paprika-zluta-1-ks",
-      "name": "Paprika žlutá, 1 ks",
-      "previous": 18.98,
-      "now": 17.98,
-      "drop_pct": 5.3,
-      "checked_at": "2026-12-16T06:00:13+00:00"
+      "url": "https://www.kosik.cz/p794876-ronsard-bio-kureci-prsa-bez-kosti-a-kuze",
+      "name": "Ronsard BIO Kuřecí prsa bez kosti a kůže",
+      "previous": 416.47,
+      "now": 345.07,
+      "drop_pct": 17.1,
+      "checked_at": "2026-12-16T17:17:59+00:00"
     },
     {
       "store": "Košík",
-      "url": "https://www.kosik.cz/p20457-ponnath-videnske-miniparecky-85-masa",
-      "name": "Ponnath Vídeňské minipárečky (85% masa)",
-      "previous": 74.9,
-      "now": 59.9,
-      "drop_pct": 20.0,
-      "checked_at": "2026-12-16T06:03:07+00:00"
+      "url": "https://www.kosik.cz/p429165-authentic-veprova-krkovice-bez-kosti",
+      "name": "Authentic Vepřová krkovice bez kosti​",
+      "previous": 288.49,
+      "now": 270.3,
+      "drop_pct": 6.3,
+      "checked_at": "2026-12-16T17:29:59+00:00"
     },
     {
       "store": "Košík",
-      "url": "https://www.kosik.cz/p20467-ponnath-videnske-miniparecky-se-syrem",
-      "name": "Ponnath Vídeňské minipárečky se sýrem",
-      "previous": 74.9,
-      "now": 59.9,
-      "drop_pct": 20.0,
-      "checked_at": "2026-12-16T06:03:12+00:00"
+      "url": "https://www.kosik.cz/p78217-banan-1-ks",
+      "name": "Banán, 1 ks",
+      "previous": 7.18,
+      "now": 6.78,
+      "drop_pct": 5.6,
+      "checked_at": "2026-12-16T17:31:48+00:00"
     },
     {
       "store": "Košík",
-      "url": "https://www.kosik.cz/p681062-rabbit-kureci-stehna-horni",
-      "name": "Rabbit Kuřecí stehna horní",
-      "previous": 68.7,
-      "now": 54.95,
-      "drop_pct": 20.0,
-      "checked_at": "2026-12-16T06:05:05+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p681072-rabbit-kureci-stehna-spodni",
-      "name": "Rabbit Kuřecí stehna spodní",
-      "previous": 59.35,
-      "now": 52.95,
-      "drop_pct": 10.8,
-      "checked_at": "2026-12-16T06:05:09+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p743114-rama-slana",
-      "name": "Rama  slaná",
-      "previous": 64.9,
-      "now": 34.9,
-      "drop_pct": 46.2,
-      "checked_at": "2026-12-16T06:06:16+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p740506-rama-classic",
-      "name": "Rama Classic",
-      "previous": 89.9,
-      "now": 54.9,
-      "drop_pct": 38.9,
-      "checked_at": "2026-12-16T06:06:25+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p722390-rama-crema-15-na-vareni",
-      "name": "Rama Crema 15% na vaření",
-      "previous": 43.9,
-      "now": 24.9,
-      "drop_pct": 43.3,
-      "checked_at": "2026-12-16T06:06:29+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p722388-rama-crema-31-na-slehani",
-      "name": "Rama Crema 31% na šlehání",
-      "previous": 43.9,
-      "now": 28.9,
-      "drop_pct": 34.2,
-      "checked_at": "2026-12-16T06:06:34+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p740502-rama-maslova-prichut",
-      "name": "Rama máslová příchuť",
-      "previous": 89.9,
-      "now": 54.9,
-      "drop_pct": 38.9,
-      "checked_at": "2026-12-16T06:06:38+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p743112-rama-s-olivovym-olejem",
-      "name": "Rama s olivovým olejem",
-      "previous": 64.9,
-      "now": 34.9,
-      "drop_pct": 46.2,
-      "checked_at": "2026-12-16T06:06:43+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p181035-selska-kureci-stehna",
-      "name": "Selská kuřecí stehna",
-      "previous": 87.4,
-      "now": 82.63,
-      "drop_pct": 5.5,
-      "checked_at": "2026-12-16T06:08:44+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p821566-silan-aromatherapy-cape-town-koncentrovany-avivazni-pripravek-2772ml",
-      "name": "Silan Aromatherapy Cape Town koncentrovaný avivážní přípravek 2772ml",
-      "previous": 219.0,
-      "now": 169.9,
-      "drop_pct": 22.4,
-      "checked_at": "2026-12-16T06:09:02+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p821704-silan-aromatherapy-marrakesh-avivaz-2772-ml",
-      "name": "Silan Aromatherapy Marrakesh aviváž (2772 ml)",
-      "previous": 219.0,
-      "now": 169.9,
-      "drop_pct": 22.4,
-      "checked_at": "2026-12-16T06:09:16+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p821700-silan-aromatherapy-tokyo-avivaz-2772-ml",
-      "name": "Silan Aromatherapy Tokyo aviváž (2772 ml)",
-      "previous": 219.0,
-      "now": 169.9,
-      "drop_pct": 22.4,
-      "checked_at": "2026-12-16T06:09:25+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p735976-silan-avivaz-aromatherapy-dreamy-lotus-2-772l",
-      "name": "Silan Aviváž Aromatherapy Dreamy Lotus 2,772l",
-      "previous": 199.9,
-      "now": 169.9,
-      "drop_pct": 15.0,
-      "checked_at": "2026-12-16T06:09:29+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p735980-silan-avivaz-aromatherapy-fascinating-frangipani-2-7l",
-      "name": "Silan Aviváž Aromatherapy Fascinating Frangipani 2,7l",
-      "previous": 199.9,
-      "now": 169.9,
-      "drop_pct": 15.0,
-      "checked_at": "2026-12-16T06:09:34+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p735982-silan-avivaz-aromatherapy-fascinating-jungle-2-772l",
-      "name": "Silan Aviváž Aromatherapy Fascinating Jungle 2,772l",
-      "previous": 199.9,
-      "now": 169.9,
-      "drop_pct": 15.0,
-      "checked_at": "2026-12-16T06:09:38+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p735984-silan-avivaz-aromatherapy-magic-magnolia-2-772l",
-      "name": "Silan Aviváž Aromatherapy Magic Magnolia 2,772l",
-      "previous": 199.9,
-      "now": 169.9,
-      "drop_pct": 15.0,
-      "checked_at": "2026-12-16T06:09:43+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p804548-silan-avivaz-aromatherapy-relaxing-maldives-2772-ml",
-      "name": "Silan Aviváž Aromatherapy Relaxing Maldives (2772 ml)",
-      "previous": 199.9,
-      "now": 169.9,
-      "drop_pct": 15.0,
-      "checked_at": "2026-12-16T06:09:47+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p735990-silan-avivaz-fresh-sky",
-      "name": "Silan Aviváž Fresh Sky",
-      "previous": 199.9,
-      "now": 169.9,
-      "drop_pct": 15.0,
-      "checked_at": "2026-12-16T06:09:52+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p802964-smetanito-se-sunkou-4ks",
-      "name": "Smetanito Se šunkou 4ks",
-      "previous": 69.9,
-      "now": 54.9,
-      "drop_pct": 21.5,
-      "checked_at": "2026-12-16T06:10:19+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p260874-smetanito-smetanove-giga",
-      "name": "Smetanito Smetanové GIGA",
-      "previous": 69.9,
-      "now": 54.9,
-      "drop_pct": 21.5,
-      "checked_at": "2026-12-16T06:10:23+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p793102-smetanito-strivko-s-ementalem-taveny-syr",
-      "name": "Smetanito Střívko s ementálem tavený sýr",
-      "previous": 34.9,
-      "now": 25.9,
-      "drop_pct": 25.8,
-      "checked_at": "2026-12-16T06:10:28+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p655640-smetanito-syr-na-gril-a-na-panev",
-      "name": "Smetanito Sýr na gril a na pánev",
-      "previous": 104.9,
-      "now": 79.9,
-      "drop_pct": 23.8,
-      "checked_at": "2026-12-16T06:10:33+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p655650-smetanito-syr-na-gril-a-na-panev-jemne-pikantni",
-      "name": "Smetanito Sýr na gril a na pánev  jemně pikantní",
-      "previous": 104.9,
-      "now": 79.9,
-      "drop_pct": 23.8,
-      "checked_at": "2026-12-16T06:10:37+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p779000-smetanito-syr-na-gril-a-na-panev-burger",
-      "name": "Smetanito Sýr na gril a na pánev burger",
-      "previous": 104.9,
-      "now": 79.9,
-      "drop_pct": 23.8,
-      "checked_at": "2026-12-16T06:10:42+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p793092-smetanito-syr-na-gril-a-na-panev-gyros",
-      "name": "Smetanito Sýr na gril a na pánev gyros",
-      "previous": 104.9,
-      "now": 79.9,
-      "drop_pct": 23.8,
-      "checked_at": "2026-12-16T06:10:50+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p625989-vodnanske-kure-kureci-stehenni-rizky",
-      "name": "Vodňanské Kuře Kuřecí stehenní řízky",
-      "previous": 119.94,
-      "now": 89.9,
-      "drop_pct": 25.0,
-      "checked_at": "2026-12-16T06:13:05+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p818070-bref-color-auto-active-chlorine-wc-blok-3x-50-g",
-      "name": "Bref Color Auto Active Chlorine WC blok (3x 50 g)",
-      "previous": 109.9,
-      "now": 89.9,
-      "drop_pct": 18.2,
-      "checked_at": "2026-12-16T06:20:42+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p794638-citron-1-ks",
-      "name": "Citron, 1 ks",
-      "previous": 5.98,
-      "now": 4.61,
-      "drop_pct": 22.9,
-      "checked_at": "2026-12-16T06:24:00+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p20147-kostelecke-uzeniny-poctivy-vidensky-parek",
-      "name": "Kostelecké Uzeniny Poctivý vídeňský párek",
-      "previous": 79.9,
-      "now": 59.9,
-      "drop_pct": 25.0,
-      "checked_at": "2026-12-16T06:30:07+00:00"
+      "url": "https://www.kosik.cz/p681042-kureci-stehna",
+      "name": "Kuřecí stehna",
+      "previous": 53.96,
+      "now": 37.31,
+      "drop_pct": 30.9,
+      "checked_at": "2026-12-16T17:42:32+00:00"
     }
   ],
   "remaining_missing": 15
