@@ -1,6 +1,6 @@
 {
   "schema": "rk-user-monitor-v26",
-  "at": "2026-12-17T06:23:51+00:00",
+  "at": "2026-12-17T13:34:16+00:00",
   "processed": 557,
   "updated_prices": 404,
   "requested": 1090,
@@ -9,24 +9,14 @@
   ],
   "statuses": {
     "Rohlík|http_error": 1,
-    "Košík|title_mismatch": 2,
+    "Košík|title_mismatch": 1,
     "Košík|ok": 404,
     "Košík|price_unverified": 129,
-    "Košík|http_error": 21
+    "Košík|http_error": 22
   },
-  "last_price_monitor_at": "2026-12-17T06:23:51+00:00",
+  "last_price_monitor_at": "2026-12-17T13:34:16+00:00",
   "checked_last_6h": 557,
-  "verified_price_last_6h": 405,
-  "new_drops": [
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p78217-banan-1-ks",
-      "name": "Banán, 1 ks",
-      "previous": 7.98,
-      "now": 7.18,
-      "drop_pct": 10.0,
-      "checked_at": "2026-12-17T06:09:26+00:00"
-    }
-  ],
+  "verified_price_last_6h": 404,
+  "new_drops": [],
   "remaining_missing": 15
 }
