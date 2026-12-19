@@ -1,48 +1,31 @@
 {
   "schema": "rk-user-monitor-v26",
-  "at": "2026-12-19T17:38:17+00:00",
-  "processed": 557,
-  "updated_prices": 408,
-  "requested": 1090,
+  "at": "2026-12-19T21:26:41+00:00",
+  "processed": 198,
+  "updated_prices": 137,
+  "requested": 731,
   "blocked_stores": [
     "Rohlík"
   ],
   "statuses": {
     "Rohlík|http_error": 1,
-    "Košík|ok": 408,
-    "Košík|price_unverified": 126,
-    "Košík|http_error": 22
+    "Košík|title_mismatch": 3,
+    "Košík|ok": 137,
+    "Košík|price_unverified": 52,
+    "Košík|http_error": 5
   },
-  "last_price_monitor_at": "2026-12-19T17:38:17+00:00",
+  "last_price_monitor_at": "2026-12-19T21:26:41+00:00",
   "checked_last_6h": 558,
   "verified_price_last_6h": 408,
   "new_drops": [
     {
       "store": "Košík",
-      "url": "https://www.kosik.cz/p819094-metro-chef-mrkev-karotka-prana-1-ks",
-      "name": "Metro Chef Mrkev karotka praná, 1 ks",
-      "previous": 2.99,
-      "now": 2.74,
-      "drop_pct": 8.4,
-      "checked_at": "2026-12-19T17:00:38+00:00"
-    },
-    {
-      "store": "Košík",
       "url": "https://www.kosik.cz/p809514-paprika-bila-1-ks",
       "name": "Paprika bílá, 1 ks",
-      "previous": 11.99,
-      "now": 10.99,
-      "drop_pct": 8.3,
-      "checked_at": "2026-12-19T17:03:24+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p803198-paprika-zelena-1-ks",
-      "name": "Paprika zelená, 1 ks",
-      "previous": 28.78,
-      "now": 20.38,
-      "drop_pct": 29.2,
-      "checked_at": "2026-12-19T17:03:36+00:00"
+      "previous": 10.99,
+      "now": 9.99,
+      "drop_pct": 9.1,
+      "checked_at": "2026-12-19T21:18:16+00:00"
     }
   ],
   "remaining_missing": 15
