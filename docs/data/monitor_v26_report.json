@@ -1,49 +1,58 @@
 {
   "schema": "rk-user-monitor-v26",
-  "at": "2026-12-19T05:41:25+00:00",
+  "at": "2026-12-19T12:36:30+00:00",
   "processed": 557,
-  "updated_prices": 401,
+  "updated_prices": 405,
   "requested": 1090,
   "blocked_stores": [
     "Rohlík"
   ],
   "statuses": {
     "Rohlík|http_error": 1,
-    "Košík|title_mismatch": 8,
-    "Košík|ok": 401,
+    "Košík|title_mismatch": 3,
+    "Košík|ok": 405,
     "Košík|price_unverified": 126,
-    "Košík|http_error": 21
+    "Košík|http_error": 22
   },
-  "last_price_monitor_at": "2026-12-19T05:41:25+00:00",
+  "last_price_monitor_at": "2026-12-19T12:36:30+00:00",
   "checked_last_6h": 557,
-  "verified_price_last_6h": 401,
+  "verified_price_last_6h": 405,
   "new_drops": [
     {
       "store": "Košík",
-      "url": "https://www.kosik.cz/p819094-metro-chef-mrkev-karotka-prana-1-ks",
-      "name": "Metro Chef Mrkev karotka praná, 1 ks",
-      "previous": 2.99,
-      "now": 2.74,
-      "drop_pct": 8.4,
-      "checked_at": "2026-12-19T05:02:51+00:00"
+      "url": "https://www.kosik.cz/p805304-paprika-cervena-kapie-1-ks",
+      "name": "Paprika červená kapie, 1 ks",
+      "previous": 9.49,
+      "now": 8.54,
+      "drop_pct": 10.0,
+      "checked_at": "2026-12-19T12:01:26+00:00"
     },
     {
       "store": "Košík",
-      "url": "https://www.kosik.cz/p809514-paprika-bila-1-ks",
-      "name": "Paprika bílá, 1 ks",
-      "previous": 11.99,
-      "now": 9.99,
-      "drop_pct": 16.7,
-      "checked_at": "2026-12-19T05:05:40+00:00"
+      "url": "https://www.kosik.cz/p680992-rabbit-venkovske-prsni-rizky-bez-kuze",
+      "name": "Rabbit Venkovské prsní řízky bez kůže",
+      "previous": 224.92,
+      "now": 202.43,
+      "drop_pct": 10.0,
+      "checked_at": "2026-12-19T12:06:45+00:00"
     },
     {
       "store": "Košík",
-      "url": "https://www.kosik.cz/p78217-banan-1-ks",
-      "name": "Banán, 1 ks",
-      "previous": 7.58,
-      "now": 7.18,
-      "drop_pct": 5.3,
-      "checked_at": "2026-12-19T05:26:57+00:00"
+      "url": "https://www.kosik.cz/p78177-chiquita-banan-1-ks",
+      "name": "Chiquita Banán, 1 ks",
+      "previous": 10.58,
+      "now": 9.52,
+      "drop_pct": 10.0,
+      "checked_at": "2026-12-19T12:23:46+00:00"
+    },
+    {
+      "store": "Košík",
+      "url": "https://www.kosik.cz/p794638-citron-1-ks",
+      "name": "Citron, 1 ks",
+      "previous": 4.61,
+      "now": 4.28,
+      "drop_pct": 7.2,
+      "checked_at": "2026-12-19T12:25:44+00:00"
     }
   ],
   "remaining_missing": 15
