@@ -1,6 +1,6 @@
 {
   "schema": "rk-user-monitor-v26",
-  "at": "2026-12-20T05:31:26+00:00",
+  "at": "2026-12-20T12:41:41+00:00",
   "processed": 557,
   "updated_prices": 407,
   "requested": 1090,
@@ -9,12 +9,11 @@
   ],
   "statuses": {
     "Rohlík|http_error": 1,
-    "Košík|title_mismatch": 1,
+    "Košík|price_unverified": 125,
     "Košík|ok": 407,
-    "Košík|http_error": 23,
-    "Košík|price_unverified": 125
+    "Košík|http_error": 24
   },
-  "last_price_monitor_at": "2026-12-20T05:31:26+00:00",
+  "last_price_monitor_at": "2026-12-20T12:41:41+00:00",
   "checked_last_6h": 557,
   "verified_price_last_6h": 407,
   "new_drops": [
@@ -22,46 +21,19 @@
       "store": "Košík",
       "url": "https://www.kosik.cz/p78217-banan-1-ks",
       "name": "Banán, 1 ks",
-      "previous": 7.98,
-      "now": 6.38,
-      "drop_pct": 20.1,
-      "checked_at": "2026-12-20T05:02:22+00:00"
+      "previous": 6.38,
+      "now": 5.59,
+      "drop_pct": 12.4,
+      "checked_at": "2026-12-20T12:12:41+00:00"
     },
     {
       "store": "Košík",
-      "url": "https://www.kosik.cz/p78177-chiquita-banan-1-ks",
-      "name": "Chiquita Banán, 1 ks",
-      "previous": 11.64,
-      "now": 10.05,
-      "drop_pct": 13.7,
-      "checked_at": "2026-12-20T05:04:00+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p819094-metro-chef-mrkev-karotka-prana-1-ks",
-      "name": "Metro Chef Mrkev karotka praná, 1 ks",
-      "previous": 2.99,
-      "now": 2.24,
-      "drop_pct": 25.1,
-      "checked_at": "2026-12-20T05:20:20+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p805304-paprika-cervena-kapie-1-ks",
-      "name": "Paprika červená kapie, 1 ks",
-      "previous": 10.44,
-      "now": 9.49,
-      "drop_pct": 9.1,
-      "checked_at": "2026-12-20T05:23:28+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p803200-paprika-zluta-1-ks",
-      "name": "Paprika žlutá, 1 ks",
-      "previous": 16.98,
-      "now": 15.98,
-      "drop_pct": 5.9,
-      "checked_at": "2026-12-20T05:23:41+00:00"
+      "url": "https://www.kosik.cz/p725876-primas-farmarska-krkovice-na-gril-s-bylinkami",
+      "name": "Primas Farmářská krkovice na gril s bylinkami",
+      "previous": 105.26,
+      "now": 89.47,
+      "drop_pct": 15.0,
+      "checked_at": "2026-12-20T12:37:11+00:00"
     }
   ],
   "remaining_missing": 15
