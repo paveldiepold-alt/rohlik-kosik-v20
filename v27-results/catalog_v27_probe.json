@@ -1,14 +1,21 @@
 {
   "schema": "rk-v27-category-probe",
-  "at": "2026-12-23T06:33:12+00:00",
+  "at": "2026-12-23T14:18:48+00:00",
   "total": 1090,
   "source_generated_at": "2026-10-21T14:12:55+00:00",
-  "selected_initial": 0,
-  "attempted": 0,
-  "blocked_stores": [],
+  "selected_initial": 3,
+  "attempted": 3,
+  "blocked_stores": [
+    "Rohlík"
+  ],
   "preexisting_shop_backoffs": [],
-  "shop_backoff_until": {},
-  "statuses": {},
+  "shop_backoff_until": {
+    "Rohlík": "2026-12-24T14:18:44+00:00"
+  },
+  "statuses": {
+    "Košík|http_error": 2,
+    "Rohlík|blocked": 1
+  },
   "still_without_category": 13,
   "still_needing_probe": 4,
   "trusted_but_unmapped": 9,
