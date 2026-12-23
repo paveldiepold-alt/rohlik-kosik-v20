@@ -1,57 +1,31 @@
 {
   "schema": "rk-user-monitor-v26",
-  "at": "2026-12-23T14:18:08+00:00",
+  "at": "2026-12-23T23:32:22+00:00",
   "processed": 557,
-  "updated_prices": 405,
+  "updated_prices": 404,
   "requested": 1090,
   "blocked_stores": [
     "Rohlík"
   ],
   "statuses": {
     "Rohlík|http_error": 1,
-    "Košík|ok": 405,
+    "Košík|ok": 404,
     "Košík|price_unverified": 127,
+    "Košík|title_mismatch": 1,
     "Košík|http_error": 24
   },
-  "last_price_monitor_at": "2026-12-23T14:18:08+00:00",
+  "last_price_monitor_at": "2026-12-23T23:32:22+00:00",
   "checked_last_6h": 557,
-  "verified_price_last_6h": 405,
+  "verified_price_last_6h": 404,
   "new_drops": [
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p809514-paprika-bila-1-ks",
-      "name": "Paprika bílá, 1 ks",
-      "previous": 10.49,
-      "now": 8.39,
-      "drop_pct": 20.0,
-      "checked_at": "2026-12-23T13:54:27+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p805304-paprika-cervena-kapie-1-ks",
-      "name": "Paprika červená kapie, 1 ks",
-      "previous": 10.44,
-      "now": 9.49,
-      "drop_pct": 9.1,
-      "checked_at": "2026-12-23T13:54:48+00:00"
-    },
     {
       "store": "Košík",
       "url": "https://www.kosik.cz/p78217-banan-1-ks",
       "name": "Banán, 1 ks",
-      "previous": 6.78,
-      "now": 5.59,
-      "drop_pct": 17.6,
-      "checked_at": "2026-12-23T14:15:09+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p78177-chiquita-banan-1-ks",
-      "name": "Chiquita Banán, 1 ks",
-      "previous": 8.46,
-      "now": 7.94,
-      "drop_pct": 6.1,
-      "checked_at": "2026-12-23T14:16:47+00:00"
+      "previous": 5.59,
+      "now": 5.26,
+      "drop_pct": 5.9,
+      "checked_at": "2026-12-23T23:29:21+00:00"
     }
   ],
   "remaining_missing": 15
