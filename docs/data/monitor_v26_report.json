@@ -1,49 +1,57 @@
 {
   "schema": "rk-user-monitor-v26",
-  "at": "2026-12-22T23:39:32+00:00",
+  "at": "2026-12-23T06:32:45+00:00",
   "processed": 557,
-  "updated_prices": 404,
+  "updated_prices": 406,
   "requested": 1090,
   "blocked_stores": [
     "Rohlík"
   ],
   "statuses": {
     "Rohlík|http_error": 1,
-    "Košík|title_mismatch": 1,
-    "Košík|ok": 404,
-    "Košík|price_unverified": 127,
+    "Košík|ok": 406,
+    "Košík|price_unverified": 126,
     "Košík|http_error": 24
   },
-  "last_price_monitor_at": "2026-12-22T23:39:32+00:00",
+  "last_price_monitor_at": "2026-12-23T06:32:45+00:00",
   "checked_last_6h": 557,
-  "verified_price_last_6h": 404,
+  "verified_price_last_6h": 406,
   "new_drops": [
+    {
+      "store": "Košík",
+      "url": "https://www.kosik.cz/p794638-citron-1-ks",
+      "name": "Citron, 1 ks",
+      "previous": 5.59,
+      "now": 4.94,
+      "drop_pct": 11.6,
+      "checked_at": "2026-12-23T05:52:05+00:00"
+    },
     {
       "store": "Košík",
       "url": "https://www.kosik.cz/p819094-metro-chef-mrkev-karotka-prana-1-ks",
       "name": "Metro Chef Mrkev karotka praná, 1 ks",
-      "previous": 3.73,
-      "now": 3.07,
-      "drop_pct": 17.7,
-      "checked_at": "2026-12-22T23:12:59+00:00"
+      "previous": 3.07,
+      "now": 2.85,
+      "drop_pct": 7.2,
+      "checked_at": "2026-12-23T06:06:20+00:00"
     },
     {
       "store": "Košík",
-      "url": "https://www.kosik.cz/p770270-paprika-bila-vanicka",
-      "name": "Paprika bílá, vanička",
-      "previous": 79.9,
-      "now": 64.9,
-      "drop_pct": 18.8,
-      "checked_at": "2026-12-22T23:15:50+00:00"
+      "url": "https://www.kosik.cz/p681102-rabbit-kureci-stehenni-rizek-bez-kuze",
+      "name": "Rabbit Kuřecí stehenní řízek bez kůže",
+      "previous": 103.95,
+      "now": 97.95,
+      "drop_pct": 5.8,
+      "checked_at": "2026-12-23T06:14:27+00:00"
     },
     {
       "store": "Košík",
-      "url": "https://www.kosik.cz/p799672-paprika-cervena-kapie-vanicka",
-      "name": "Paprika červená kapie, vanička",
-      "previous": 69.9,
-      "now": 52.9,
-      "drop_pct": 24.3,
-      "checked_at": "2026-12-22T23:16:11+00:00"
+      "url": "https://www.kosik.cz/p78177-chiquita-banan-1-ks",
+      "name": "Chiquita Banán, 1 ks",
+      "previous": 8.99,
+      "now": 8.46,
+      "drop_pct": 5.9,
+      "checked_at": "2026-12-23T06:31:24+00:00"
     }
   ],
   "remaining_missing": 15
