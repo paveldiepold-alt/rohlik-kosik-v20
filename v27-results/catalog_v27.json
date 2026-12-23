@@ -73757,7 +73757,7 @@
     "shop_backoff_until": {
       "Rohlík": "2026-12-24T14:18:44+00:00"
     },
-    "last_batch_at": "2026-12-23T14:18:48+00:00"
+    "last_batch_at": "2026-12-23T20:39:18+00:00"
   },
   "v27_audit": {
     "rules_configured": 75,
@@ -73776,7 +73776,7 @@
     ],
     "unknown_rule_ids": [],
     "schema": "rk-v27-taxonomy-audit",
-    "generated_at": "2026-12-23T14:18:49+00:00",
+    "generated_at": "2026-12-23T20:39:19+00:00",
     "source_generated_at": "2026-10-21T14:12:55+00:00",
     "products_before": 1090,
     "products_after": 1090,
