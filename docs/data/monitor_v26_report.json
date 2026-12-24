@@ -1,6 +1,6 @@
 {
   "schema": "rk-user-monitor-v26",
-  "at": "2026-12-24T14:23:31+00:00",
+  "at": "2026-12-24T23:29:08+00:00",
   "processed": 557,
   "updated_prices": 405,
   "requested": 1090,
@@ -9,68 +9,203 @@
   ],
   "statuses": {
     "Rohlík|http_error": 1,
-    "Košík|title_mismatch": 1,
+    "Košík|title_mismatch": 4,
     "Košík|ok": 405,
-    "Košík|price_unverified": 126,
+    "Košík|price_unverified": 123,
     "Košík|http_error": 24
   },
-  "last_price_monitor_at": "2026-12-24T14:23:31+00:00",
+  "last_price_monitor_at": "2026-12-24T23:29:08+00:00",
   "checked_last_6h": 557,
   "verified_price_last_6h": 405,
   "new_drops": [
     {
       "store": "Košík",
-      "url": "https://www.kosik.cz/p19867-le-co-kureci-sunka-pro-deti-nejvyssi-jakost-platky-92-masa",
-      "name": "Le & Co Kuřecí šunka pro děti nejvyšší jakost plátky (92% masa)",
+      "url": "https://www.kosik.cz/p720080-paprika-cervena-ramiro-sacek-2-ks",
+      "name": "Paprika červená Ramiro, sáček 2 ks",
+      "previous": 49.9,
+      "now": 32.9,
+      "drop_pct": 34.1,
+      "checked_at": "2026-12-24T23:05:18+00:00"
+    },
+    {
+      "store": "Košík",
+      "url": "https://www.kosik.cz/p770570-persil-color-praci-gel-na-barevne-pradlo",
+      "name": "Persil Color prací gel na barevné prádlo",
+      "previous": 369.0,
+      "now": 289.0,
+      "drop_pct": 21.7,
+      "checked_at": "2026-12-24T23:05:59+00:00"
+    },
+    {
+      "store": "Košík",
+      "url": "https://www.kosik.cz/p741410-persil-color-praci-gel-na-barevne-pradlo",
+      "name": "Persil Color prací gel na barevné prádlo",
+      "previous": 529.0,
+      "now": 444.0,
+      "drop_pct": 16.1,
+      "checked_at": "2026-12-24T23:06:04+00:00"
+    },
+    {
+      "store": "Košík",
+      "url": "https://www.kosik.cz/p813464-persil-color-praci-prasek",
+      "name": "Persil Color prací prášek",
+      "previous": 739.0,
+      "now": 578.0,
+      "drop_pct": 21.8,
+      "checked_at": "2026-12-24T23:06:18+00:00"
+    },
+    {
+      "store": "Košík",
+      "url": "https://www.kosik.cz/p770634-persil-color-praci-prasek-na-barevne-pradlo-box",
+      "name": "Persil Color prací prášek na barevné prádlo BOX",
+      "previous": 529.0,
+      "now": 444.0,
+      "drop_pct": 16.1,
+      "checked_at": "2026-12-24T23:06:22+00:00"
+    },
+    {
+      "store": "Košík",
+      "url": "https://www.kosik.cz/p813460-persil-discs-color-praci-kapsle",
+      "name": "Persil Discs Color prací kapsle",
+      "previous": 799.0,
+      "now": 619.0,
+      "drop_pct": 22.5,
+      "checked_at": "2026-12-24T23:06:40+00:00"
+    },
+    {
+      "store": "Košík",
+      "url": "https://www.kosik.cz/p813458-persil-discs-universal-praci-kapsle",
+      "name": "Persil Discs Universal prací kapsle",
+      "previous": 799.0,
+      "now": 619.0,
+      "drop_pct": 22.5,
+      "checked_at": "2026-12-24T23:06:45+00:00"
+    },
+    {
+      "store": "Košík",
+      "url": "https://www.kosik.cz/p813462-persil-expert-freshness-by-silan-praci-prasek",
+      "name": "Persil Expert Freshness by Silan prací prášek",
+      "previous": 739.0,
+      "now": 578.0,
+      "drop_pct": 21.8,
+      "checked_at": "2026-12-24T23:06:54+00:00"
+    },
+    {
+      "store": "Košík",
+      "url": "https://www.kosik.cz/p813452-persil-expert-freshness-by-silan-praci-prasek",
+      "name": "Persil Expert Freshness by Silan prací prášek",
+      "previous": 529.0,
+      "now": 444.0,
+      "drop_pct": 16.1,
+      "checked_at": "2026-12-24T23:06:59+00:00"
+    },
+    {
+      "store": "Košík",
+      "url": "https://www.kosik.cz/p770574-persil-expert-sensitive-praci-prasek-pro-citlivou-pokozku",
+      "name": "Persil Expert Sensitive prací prášek pro citlivou pokožku",
+      "previous": 349.0,
+      "now": 299.0,
+      "drop_pct": 14.3,
+      "checked_at": "2026-12-24T23:07:17+00:00"
+    },
+    {
+      "store": "Košík",
+      "url": "https://www.kosik.cz/p804534-persil-ultra-koncentrovany-sensitive-gel-2x-62-pracich-davek",
+      "name": "Persil Ultra koncentrovaný Sensitive Gel, 2x 62 pracích dávek",
+      "previous": 699.0,
+      "now": 589.0,
+      "drop_pct": 15.7,
+      "checked_at": "2026-12-24T23:07:44+00:00"
+    },
+    {
+      "store": "Košík",
+      "url": "https://www.kosik.cz/p770598-persil-universal-praci-gel",
+      "name": "Persil Universal prací gel",
+      "previous": 184.9,
+      "now": 159.9,
+      "drop_pct": 13.5,
+      "checked_at": "2026-12-24T23:07:49+00:00"
+    },
+    {
+      "store": "Košík",
+      "url": "https://www.kosik.cz/p770578-persil-universal-praci-prasek",
+      "name": "Persil Universal prací prášek",
+      "previous": 369.0,
+      "now": 299.0,
+      "drop_pct": 19.0,
+      "checked_at": "2026-12-24T23:07:58+00:00"
+    },
+    {
+      "store": "Košík",
+      "url": "https://www.kosik.cz/p795406-sedlcansky-hermelin-protein",
+      "name": "Sedlčanský Hermelín PROTEIN",
+      "previous": 47.9,
+      "now": 37.9,
+      "drop_pct": 20.9,
+      "checked_at": "2026-12-24T23:13:45+00:00"
+    },
+    {
+      "store": "Košík",
+      "url": "https://www.kosik.cz/p18737-sedlcansky-hermelin-original",
+      "name": "Sedlčanský Hermelín originál",
+      "previous": 47.9,
+      "now": 34.9,
+      "drop_pct": 27.1,
+      "checked_at": "2026-12-24T23:13:58+00:00"
+    },
+    {
+      "store": "Košík",
+      "url": "https://www.kosik.cz/p740664-sedlcansky-hermelin-pikantni-100g",
+      "name": "Sedlčanský Hermelín pikantní 100g",
+      "previous": 47.9,
+      "now": 34.9,
+      "drop_pct": 27.1,
+      "checked_at": "2026-12-24T23:14:02+00:00"
+    },
+    {
+      "store": "Košík",
+      "url": "https://www.kosik.cz/p85577-vesela-krava-lahodna-xl-taveny-syr-16-ks",
+      "name": "Veselá Kráva Lahodná XL Tavený sýr (16 ks)",
+      "previous": 94.9,
+      "now": 69.9,
+      "drop_pct": 26.3,
+      "checked_at": "2026-12-24T23:17:49+00:00"
+    },
+    {
+      "store": "Košík",
+      "url": "https://www.kosik.cz/p823538-vodnanske-kure-kureci-prsa-k-natrhani-sous-vide",
+      "name": "Vodňanské Kuře Kuřecí prsa k natrhání sous vide",
+      "previous": 122.9,
+      "now": 89.9,
+      "drop_pct": 26.9,
+      "checked_at": "2026-12-24T23:18:26+00:00"
+    },
+    {
+      "store": "Košík",
+      "url": "https://www.kosik.cz/p718434-avokado-hass-ready-to-eat-2-ks",
+      "name": "Avokádo Hass \"Ready to Eat\", 2 ks",
+      "previous": 64.9,
+      "now": 44.9,
+      "drop_pct": 30.8,
+      "checked_at": "2026-12-24T23:24:23+00:00"
+    },
+    {
+      "store": "Košík",
+      "url": "https://www.kosik.cz/p770606-persil-expert-sensitive-praci-gel-pro-citlivou-pokozku",
+      "name": "Persil Expert Sensitive prací gel pro citlivou pokožku",
+      "previous": 529.0,
+      "now": 444.0,
+      "drop_pct": 16.1,
+      "checked_at": "2026-12-24T23:26:02+00:00"
+    },
+    {
+      "store": "Košík",
+      "url": "https://www.kosik.cz/p97137-chodura-moravska-sunka-vyberova-87-masa",
+      "name": "Chodura Moravská šunka výběrová (87% masa)",
       "previous": 39.9,
-      "now": 29.9,
-      "drop_pct": 25.1,
-      "checked_at": "2026-12-24T13:50:11+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p819094-metro-chef-mrkev-karotka-prana-1-ks",
-      "name": "Metro Chef Mrkev karotka praná, 1 ks",
-      "previous": 3.07,
-      "now": 2.85,
-      "drop_pct": 7.2,
-      "checked_at": "2026-12-24T13:57:05+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p809514-paprika-bila-1-ks",
-      "name": "Paprika bílá, 1 ks",
-      "previous": 10.49,
-      "now": 7.34,
-      "drop_pct": 30.0,
-      "checked_at": "2026-12-24T13:59:50+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p794752-paprika-cervena-1-ks",
-      "name": "Paprika červená, 1 ks",
-      "previous": 17.98,
-      "now": 16.98,
-      "drop_pct": 5.6,
-      "checked_at": "2026-12-24T14:00:21+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p794876-ronsard-bio-kureci-prsa-bez-kosti-a-kuze",
-      "name": "Ronsard BIO Kuřecí prsa bez kosti a kůže",
-      "previous": 368.87,
-      "now": 276.65,
-      "drop_pct": 25.0,
-      "checked_at": "2026-12-24T14:06:59+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p78217-banan-1-ks",
-      "name": "Banán, 1 ks",
-      "previous": 5.59,
-      "now": 4.61,
-      "drop_pct": 17.5,
-      "checked_at": "2026-12-24T14:20:32+00:00"
+      "now": 18.9,
+      "drop_pct": 52.6,
+      "checked_at": "2026-12-24T23:28:32+00:00"
     }
   ],
   "remaining_missing": 15
