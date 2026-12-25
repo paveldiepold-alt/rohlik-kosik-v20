@@ -1,68 +1,21 @@
 {
   "schema": "rk-user-monitor-v26",
-  "at": "2026-12-25T06:31:40+00:00",
+  "at": "2026-12-25T14:16:10+00:00",
   "processed": 557,
-  "updated_prices": 405,
+  "updated_prices": 406,
   "requested": 1090,
   "blocked_stores": [
     "Rohlík"
   ],
   "statuses": {
     "Rohlík|http_error": 1,
-    "Košík|ok": 405,
+    "Košík|ok": 406,
     "Košík|price_unverified": 126,
-    "Košík|http_error": 24,
-    "Košík|title_mismatch": 1
+    "Košík|http_error": 24
   },
-  "last_price_monitor_at": "2026-12-25T06:31:40+00:00",
+  "last_price_monitor_at": "2026-12-25T14:16:10+00:00",
   "checked_last_6h": 557,
-  "verified_price_last_6h": 405,
-  "new_drops": [
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p721402-hrozny-bile-bezsemenne",
-      "name": "Hrozny bílé, bezsemenné",
-      "previous": 69.9,
-      "now": 59.9,
-      "drop_pct": 14.3,
-      "checked_at": "2026-12-25T05:55:02+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p20177-kostelecke-uzeniny-poctiva-pecena-sunka-nejvyssi-jakosti-95-masa",
-      "name": "Kostelecké Uzeniny Poctivá pečená šunka nejvyšší jakosti (95% masa)",
-      "previous": 47.9,
-      "now": 36.9,
-      "drop_pct": 23.0,
-      "checked_at": "2026-12-25T05:56:10+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p681042-kureci-stehna",
-      "name": "Kuřecí stehna",
-      "previous": 62.35,
-      "now": 46.75,
-      "drop_pct": 25.0,
-      "checked_at": "2026-12-25T05:57:15+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p3207-linteo-kuchynske-uterky-classic-2vrstve",
-      "name": "Linteo Kuchyňské utěrky Classic 2vrstvé",
-      "previous": 89.9,
-      "now": 59.9,
-      "drop_pct": 33.4,
-      "checked_at": "2026-12-25T06:01:59+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p776516-orion-studentska-pecet-oplatka-s-kakaovou-naplni-macena-v-mlecne-cokolade",
-      "name": "ORION Studentská pečeť Oplatka s kakaovou náplní máčená v mléčné čokoládě",
-      "previous": 19.9,
-      "now": 14.9,
-      "drop_pct": 25.1,
-      "checked_at": "2026-12-25T06:06:20+00:00"
-    }
-  ],
+  "verified_price_last_6h": 406,
+  "new_drops": [],
   "remaining_missing": 15
 }
