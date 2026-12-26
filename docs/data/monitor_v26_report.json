@@ -1,48 +1,40 @@
 {
   "schema": "rk-user-monitor-v26",
-  "at": "2026-12-25T23:28:26+00:00",
+  "at": "2026-12-26T06:24:48+00:00",
   "processed": 557,
-  "updated_prices": 406,
+  "updated_prices": 403,
   "requested": 1090,
   "blocked_stores": [
     "Rohlík"
   ],
   "statuses": {
     "Rohlík|http_error": 1,
-    "Košík|ok": 406,
+    "Košík|title_mismatch": 3,
+    "Košík|ok": 403,
     "Košík|price_unverified": 126,
     "Košík|http_error": 24
   },
-  "last_price_monitor_at": "2026-12-25T23:28:26+00:00",
+  "last_price_monitor_at": "2026-12-26T06:24:48+00:00",
   "checked_last_6h": 557,
-  "verified_price_last_6h": 406,
+  "verified_price_last_6h": 403,
   "new_drops": [
     {
       "store": "Košík",
-      "url": "https://www.kosik.cz/p794752-paprika-cervena-1-ks",
-      "name": "Paprika červená, 1 ks",
+      "url": "https://www.kosik.cz/p819094-metro-chef-mrkev-karotka-prana-1-ks",
+      "name": "Metro Chef Mrkev karotka praná, 1 ks",
+      "previous": 2.85,
+      "now": 2.63,
+      "drop_pct": 7.7,
+      "checked_at": "2026-12-26T05:57:48+00:00"
+    },
+    {
+      "store": "Košík",
+      "url": "https://www.kosik.cz/p803200-paprika-zluta-1-ks",
+      "name": "Paprika žlutá, 1 ks",
       "previous": 16.98,
       "now": 15.98,
       "drop_pct": 5.9,
-      "checked_at": "2026-12-25T23:05:01+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p794876-ronsard-bio-kureci-prsa-bez-kosti-a-kuze",
-      "name": "Ronsard BIO Kuřecí prsa bez kosti a kůže",
-      "previous": 276.65,
-      "now": 258.21,
-      "drop_pct": 6.7,
-      "checked_at": "2026-12-25T23:11:44+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p78217-banan-1-ks",
-      "name": "Banán, 1 ks",
-      "previous": 4.61,
-      "now": 1.32,
-      "drop_pct": 71.4,
-      "checked_at": "2026-12-25T23:25:25+00:00"
+      "checked_at": "2026-12-26T06:01:13+00:00"
     }
   ],
   "remaining_missing": 15
