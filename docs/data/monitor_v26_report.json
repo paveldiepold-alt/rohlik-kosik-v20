@@ -1,94 +1,30 @@
 {
   "schema": "rk-user-monitor-v26",
-  "at": "2026-12-26T13:33:39+00:00",
+  "at": "2026-12-26T22:23:36+00:00",
   "processed": 557,
-  "updated_prices": 404,
+  "updated_prices": 405,
   "requested": 1090,
   "blocked_stores": [
     "Rohlík"
   ],
   "statuses": {
     "Rohlík|http_error": 1,
-    "Košík|title_mismatch": 1,
-    "Košík|ok": 404,
+    "Košík|ok": 405,
     "Košík|price_unverified": 127,
     "Košík|http_error": 24
   },
-  "last_price_monitor_at": "2026-12-26T13:33:39+00:00",
+  "last_price_monitor_at": "2026-12-26T22:23:36+00:00",
   "checked_last_6h": 557,
-  "verified_price_last_6h": 404,
+  "verified_price_last_6h": 405,
   "new_drops": [
     {
       "store": "Košík",
-      "url": "https://www.kosik.cz/p12277-citrony-sit",
-      "name": "Citrony, síť",
-      "previous": 39.9,
-      "now": 29.9,
-      "drop_pct": 25.1,
-      "checked_at": "2026-12-26T12:52:54+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p721400-hrozny-cervene-bezsemenne",
-      "name": "Hrozny červené, bezsemenné",
-      "previous": 79.9,
-      "now": 69.9,
-      "drop_pct": 12.5,
-      "checked_at": "2026-12-26T12:57:43+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p819094-metro-chef-mrkev-karotka-prana-1-ks",
-      "name": "Metro Chef Mrkev karotka praná, 1 ks",
-      "previous": 2.63,
-      "now": 2.19,
-      "drop_pct": 16.7,
-      "checked_at": "2026-12-26T13:07:05+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p214094-mrkev-prana-baleni",
-      "name": "Mrkev praná, balení",
-      "previous": 18.9,
-      "now": 12.9,
-      "drop_pct": 31.7,
-      "checked_at": "2026-12-26T13:07:45+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p805304-paprika-cervena-kapie-1-ks",
-      "name": "Paprika červená kapie, 1 ks",
-      "previous": 9.49,
-      "now": 8.49,
-      "drop_pct": 10.5,
-      "checked_at": "2026-12-26T13:10:13+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p20447-ponnath-spekacky",
-      "name": "Ponnath Špekáčky",
-      "previous": 64.9,
-      "now": 51.92,
-      "drop_pct": 20.0,
-      "checked_at": "2026-12-26T13:13:31+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p795666-avokado-hass-ready-to-eat-1-ks",
-      "name": "Avokádo Hass \"ready to eat\", 1 ks",
-      "previous": 59.9,
-      "now": 49.9,
-      "drop_pct": 16.7,
-      "checked_at": "2026-12-26T13:29:01+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p78177-chiquita-banan-1-ks",
-      "name": "Chiquita Banán, 1 ks",
-      "previous": 8.46,
-      "now": 7.41,
-      "drop_pct": 12.4,
-      "checked_at": "2026-12-26T13:32:17+00:00"
+      "url": "https://www.kosik.cz/p803200-paprika-zluta-1-ks",
+      "name": "Paprika žlutá, 1 ks",
+      "previous": 16.98,
+      "now": 15.98,
+      "drop_pct": 5.9,
+      "checked_at": "2026-12-26T22:00:21+00:00"
     }
   ],
   "remaining_missing": 15
