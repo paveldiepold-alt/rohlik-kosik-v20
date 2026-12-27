@@ -1,58 +1,49 @@
 {
   "schema": "rk-user-monitor-v26",
-  "at": "2026-12-27T13:44:34+00:00",
+  "at": "2026-12-27T22:50:17+00:00",
   "processed": 557,
-  "updated_prices": 399,
+  "updated_prices": 401,
   "requested": 1090,
   "blocked_stores": [
     "Rohlík"
   ],
   "statuses": {
     "Rohlík|http_error": 1,
-    "Košík|title_mismatch": 5,
-    "Košík|ok": 399,
+    "Košík|title_mismatch": 3,
+    "Košík|ok": 401,
     "Košík|price_unverified": 127,
     "Košík|http_error": 25
   },
-  "last_price_monitor_at": "2026-12-27T13:44:34+00:00",
+  "last_price_monitor_at": "2026-12-27T22:50:17+00:00",
   "checked_last_6h": 557,
-  "verified_price_last_6h": 399,
+  "verified_price_last_6h": 401,
   "new_drops": [
     {
       "store": "Košík",
-      "url": "https://www.kosik.cz/p681042-kureci-stehna",
-      "name": "Kuřecí stehna",
-      "previous": 46.75,
-      "now": 42.25,
-      "drop_pct": 9.6,
-      "checked_at": "2026-12-27T13:10:27+00:00"
+      "url": "https://www.kosik.cz/p819094-metro-chef-mrkev-karotka-prana-1-ks",
+      "name": "Metro Chef Mrkev karotka praná, 1 ks",
+      "previous": 2.79,
+      "now": 2.39,
+      "drop_pct": 14.3,
+      "checked_at": "2026-12-27T22:23:18+00:00"
     },
     {
       "store": "Košík",
-      "url": "https://www.kosik.cz/p802840-metro-chef-veprova-panenka-bez-retizku",
-      "name": "Metro Chef Vepřová panenka bez řetízku",
-      "previous": 132.55,
-      "now": 117.25,
-      "drop_pct": 11.5,
-      "checked_at": "2026-12-27T13:18:04+00:00"
+      "url": "https://www.kosik.cz/p803200-paprika-zluta-1-ks",
+      "name": "Paprika žlutá, 1 ks",
+      "previous": 15.98,
+      "now": 14.99,
+      "drop_pct": 6.2,
+      "checked_at": "2026-12-27T22:26:43+00:00"
     },
     {
       "store": "Košík",
-      "url": "https://www.kosik.cz/p805304-paprika-cervena-kapie-1-ks",
-      "name": "Paprika červená kapie, 1 ks",
-      "previous": 7.64,
-      "now": 6.64,
-      "drop_pct": 13.1,
-      "checked_at": "2026-12-27T13:20:56+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p681072-rabbit-kureci-stehna-spodni",
-      "name": "Rabbit Kuřecí stehna spodní",
-      "previous": 61.54,
-      "now": 57.15,
-      "drop_pct": 7.1,
-      "checked_at": "2026-12-27T13:26:08+00:00"
+      "url": "https://www.kosik.cz/p78217-banan-1-ks",
+      "name": "Banán, 1 ks",
+      "previous": 7.24,
+      "now": 6.58,
+      "drop_pct": 9.1,
+      "checked_at": "2026-12-27T22:47:13+00:00"
     }
   ],
   "remaining_missing": 15
