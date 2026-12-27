@@ -1,39 +1,58 @@
 {
   "schema": "rk-user-monitor-v26",
-  "at": "2026-12-27T06:14:01+00:00",
+  "at": "2026-12-27T13:44:34+00:00",
   "processed": 557,
-  "updated_prices": 404,
+  "updated_prices": 399,
   "requested": 1090,
   "blocked_stores": [
     "Rohlík"
   ],
   "statuses": {
     "Rohlík|http_error": 1,
-    "Košík|ok": 404,
-    "Košík|price_unverified": 128,
-    "Košík|http_error": 24
+    "Košík|title_mismatch": 5,
+    "Košík|ok": 399,
+    "Košík|price_unverified": 127,
+    "Košík|http_error": 25
   },
-  "last_price_monitor_at": "2026-12-27T06:14:01+00:00",
+  "last_price_monitor_at": "2026-12-27T13:44:34+00:00",
   "checked_last_6h": 557,
-  "verified_price_last_6h": 404,
+  "verified_price_last_6h": 399,
   "new_drops": [
+    {
+      "store": "Košík",
+      "url": "https://www.kosik.cz/p681042-kureci-stehna",
+      "name": "Kuřecí stehna",
+      "previous": 46.75,
+      "now": 42.25,
+      "drop_pct": 9.6,
+      "checked_at": "2026-12-27T13:10:27+00:00"
+    },
+    {
+      "store": "Košík",
+      "url": "https://www.kosik.cz/p802840-metro-chef-veprova-panenka-bez-retizku",
+      "name": "Metro Chef Vepřová panenka bez řetízku",
+      "previous": 132.55,
+      "now": 117.25,
+      "drop_pct": 11.5,
+      "checked_at": "2026-12-27T13:18:04+00:00"
+    },
     {
       "store": "Košík",
       "url": "https://www.kosik.cz/p805304-paprika-cervena-kapie-1-ks",
       "name": "Paprika červená kapie, 1 ks",
-      "previous": 8.49,
-      "now": 7.64,
-      "drop_pct": 10.0,
-      "checked_at": "2026-12-27T05:50:36+00:00"
+      "previous": 7.64,
+      "now": 6.64,
+      "drop_pct": 13.1,
+      "checked_at": "2026-12-27T13:20:56+00:00"
     },
     {
       "store": "Košík",
-      "url": "https://www.kosik.cz/p78177-chiquita-banan-1-ks",
-      "name": "Chiquita Banán, 1 ks",
-      "previous": 8.99,
-      "now": 7.94,
-      "drop_pct": 11.7,
-      "checked_at": "2026-12-27T06:12:39+00:00"
+      "url": "https://www.kosik.cz/p681072-rabbit-kureci-stehna-spodni",
+      "name": "Rabbit Kuřecí stehna spodní",
+      "previous": 61.54,
+      "now": 57.15,
+      "drop_pct": 7.1,
+      "checked_at": "2026-12-27T13:26:08+00:00"
     }
   ],
   "remaining_missing": 15
