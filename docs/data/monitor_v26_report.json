@@ -1,6 +1,6 @@
 {
   "schema": "rk-user-monitor-v26",
-  "at": "2026-12-28T17:05:52+00:00",
+  "at": "2026-12-29T02:29:20+00:00",
   "processed": 557,
   "updated_prices": 404,
   "requested": 1090,
@@ -9,122 +9,32 @@
   ],
   "statuses": {
     "Rohlík|http_error": 1,
-    "Košík|title_mismatch": 1,
+    "Košík|title_mismatch": 2,
     "Košík|ok": 404,
-    "Košík|price_unverified": 126,
-    "Košík|http_error": 25
+    "Košík|price_unverified": 124,
+    "Košík|http_error": 26
   },
-  "last_price_monitor_at": "2026-12-28T17:05:52+00:00",
+  "last_price_monitor_at": "2026-12-29T02:29:20+00:00",
   "checked_last_6h": 557,
   "verified_price_last_6h": 404,
   "new_drops": [
     {
       "store": "Košík",
-      "url": "https://www.kosik.cz/p718438-citrony-bio-baleni",
-      "name": "Citrony BIO, balení",
-      "previous": 79.9,
-      "now": 54.9,
-      "drop_pct": 31.3,
-      "checked_at": "2026-12-28T16:24:36+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p793250-fine-life-mrkev-prana-baleni",
-      "name": "Fine Life Mrkev praná, balení",
-      "previous": 24.9,
-      "now": 19.9,
-      "drop_pct": 20.1,
-      "checked_at": "2026-12-28T16:28:05+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p19927-le-co-veprova-sunka-pro-deti-nejvyssi-jakosti-92-masa",
-      "name": "Le & Co Vepřová šunka pro děti nejvyšší jakosti (92% masa)",
-      "previous": 34.9,
-      "now": 32.83,
-      "drop_pct": 5.9,
-      "checked_at": "2026-12-28T16:32:44+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p794752-paprika-cervena-1-ks",
-      "name": "Paprika červená, 1 ks",
-      "previous": 20.68,
-      "now": 15.1,
-      "drop_pct": 27.0,
-      "checked_at": "2026-12-28T16:42:20+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p817992-rajcata-cherry-ovalna-kyblik",
-      "name": "Rajčata Cherry oválná, kyblík",
-      "previous": 89.9,
-      "now": 64.9,
-      "drop_pct": 27.8,
-      "checked_at": "2026-12-28T16:47:55+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p78187-rajcata-cherry-cervena-ovalna-vanicka",
-      "name": "Rajčata cherry červená oválná, vanička",
-      "previous": 39.9,
-      "now": 31.9,
-      "drop_pct": 20.1,
-      "checked_at": "2026-12-28T16:48:13+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p625939-vodnanske-kure-kureci-prsni-rizky",
-      "name": "Vodňanské Kuře Kuřecí prsní řízky",
-      "previous": 124.75,
-      "now": 115.15,
-      "drop_pct": 7.7,
-      "checked_at": "2026-12-28T16:55:15+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p127127-authentic-veprova-krkovice-bez-kosti",
-      "name": "Authentic Vepřová krkovice bez kosti",
-      "previous": 145.54,
-      "now": 135.15,
-      "drop_pct": 7.1,
-      "checked_at": "2026-12-28T17:00:58+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p721374-bio-banany",
-      "name": "BIO Banány",
-      "previous": 39.9,
-      "now": 32.9,
-      "drop_pct": 17.5,
-      "checked_at": "2026-12-28T17:02:00+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p821782-banan-baby",
-      "name": "Banán baby",
-      "previous": 44.9,
-      "now": 34.9,
-      "drop_pct": 22.3,
-      "checked_at": "2026-12-28T17:02:36+00:00"
+      "url": "https://www.kosik.cz/p819094-metro-chef-mrkev-karotka-prana-1-ks",
+      "name": "Metro Chef Mrkev karotka praná, 1 ks",
+      "previous": 2.59,
+      "now": 1.99,
+      "drop_pct": 23.2,
+      "checked_at": "2026-12-29T02:02:22+00:00"
     },
     {
       "store": "Košík",
       "url": "https://www.kosik.cz/p78217-banan-1-ks",
       "name": "Banán, 1 ks",
-      "previous": 7.98,
-      "now": 6.91,
-      "drop_pct": 13.4,
-      "checked_at": "2026-12-28T17:02:50+00:00"
-    },
-    {
-      "store": "Košík",
-      "url": "https://www.kosik.cz/p78177-chiquita-banan-1-ks",
-      "name": "Chiquita Banán, 1 ks",
-      "previous": 10.05,
+      "previous": 6.91,
       "now": 5.59,
-      "drop_pct": 44.4,
-      "checked_at": "2026-12-28T17:04:30+00:00"
+      "drop_pct": 19.1,
+      "checked_at": "2026-12-29T02:26:17+00:00"
     }
   ],
   "remaining_missing": 15
