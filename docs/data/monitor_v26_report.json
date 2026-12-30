@@ -1,94 +1,148 @@
 {
   "schema": "rk-user-monitor-v26",
-  "at": "2026-12-29T15:36:43+00:00",
+  "at": "2026-12-30T00:10:17+00:00",
   "processed": 557,
-  "updated_prices": 405,
+  "updated_prices": 404,
   "requested": 1090,
   "blocked_stores": [
     "Rohlík"
   ],
   "statuses": {
     "Rohlík|http_error": 1,
-    "Košík|ok": 405,
-    "Košík|price_unverified": 124,
-    "Košík|http_error": 26,
-    "Košík|title_mismatch": 1
+    "Košík|title_mismatch": 4,
+    "Košík|ok": 404,
+    "Košík|price_unverified": 126,
+    "Košík|http_error": 22
   },
-  "last_price_monitor_at": "2026-12-29T15:36:43+00:00",
+  "last_price_monitor_at": "2026-12-30T00:10:17+00:00",
   "checked_last_6h": 557,
-  "verified_price_last_6h": 405,
+  "verified_price_last_6h": 404,
   "new_drops": [
     {
       "store": "Košík",
-      "url": "https://www.kosik.cz/p794638-citron-1-ks",
-      "name": "Citron, 1 ks",
-      "previous": 9.1,
-      "now": 6.44,
-      "drop_pct": 29.2,
-      "checked_at": "2026-12-29T14:55:21+00:00"
+      "url": "https://www.kosik.cz/p805304-paprika-cervena-kapie-1-ks",
+      "name": "Paprika červená kapie, 1 ks",
+      "previous": 11.39,
+      "now": 9.49,
+      "drop_pct": 16.7,
+      "checked_at": "2026-12-29T23:46:51+00:00"
     },
     {
       "store": "Košík",
-      "url": "https://www.kosik.cz/p787178-emi-food-kureci-stehenni-rizek-bez-kosti-volny-chov",
-      "name": "EMI Food Kuřecí stehenní řízek bez kosti, volný chov",
-      "previous": 229.9,
-      "now": 172.43,
-      "drop_pct": 25.0,
-      "checked_at": "2026-12-29T14:58:33+00:00"
+      "url": "https://www.kosik.cz/p799672-paprika-cervena-kapie-vanicka",
+      "name": "Paprika červená kapie, vanička",
+      "previous": 52.9,
+      "now": 49.9,
+      "drop_pct": 5.7,
+      "checked_at": "2026-12-29T23:46:55+00:00"
     },
     {
       "store": "Košík",
-      "url": "https://www.kosik.cz/p809514-paprika-bila-1-ks",
-      "name": "Paprika bílá, 1 ks",
-      "previous": 7.34,
-      "now": 6.29,
+      "url": "https://www.kosik.cz/p794752-paprika-cervena-1-ks",
+      "name": "Paprika červená, 1 ks",
+      "previous": 15.1,
+      "now": 14.26,
+      "drop_pct": 5.6,
+      "checked_at": "2026-12-29T23:47:00+00:00"
+    },
+    {
+      "store": "Košík",
+      "url": "https://www.kosik.cz/p814278-rajcata-cherry-zluta-kerikova-vanicka",
+      "name": "Rajčata Cherry žlutá keříková, vanička",
+      "previous": 149.9,
+      "now": 134.9,
+      "drop_pct": 10.0,
+      "checked_at": "2026-12-29T23:52:40+00:00"
+    },
+    {
+      "store": "Košík",
+      "url": "https://www.kosik.cz/p740506-rama-classic",
+      "name": "Rama Classic",
+      "previous": 89.9,
+      "now": 84.9,
+      "drop_pct": 5.6,
+      "checked_at": "2026-12-29T23:53:16+00:00"
+    },
+    {
+      "store": "Košík",
+      "url": "https://www.kosik.cz/p722390-rama-crema-15-na-vareni",
+      "name": "Rama Crema 15% na vaření",
+      "previous": 43.9,
+      "now": 39.9,
+      "drop_pct": 9.1,
+      "checked_at": "2026-12-29T23:53:20+00:00"
+    },
+    {
+      "store": "Košík",
+      "url": "https://www.kosik.cz/p722388-rama-crema-31-na-slehani",
+      "name": "Rama Crema 31% na šlehání",
+      "previous": 43.9,
+      "now": 39.9,
+      "drop_pct": 9.1,
+      "checked_at": "2026-12-29T23:53:25+00:00"
+    },
+    {
+      "store": "Košík",
+      "url": "https://www.kosik.cz/p740502-rama-maslova-prichut",
+      "name": "Rama máslová příchuť",
+      "previous": 89.9,
+      "now": 84.9,
+      "drop_pct": 5.6,
+      "checked_at": "2026-12-29T23:53:29+00:00"
+    },
+    {
+      "store": "Košík",
+      "url": "https://www.kosik.cz/p655640-smetanito-syr-na-gril-a-na-panev",
+      "name": "Smetanito Sýr na gril a na pánev",
+      "previous": 104.9,
+      "now": 89.9,
       "drop_pct": 14.3,
-      "checked_at": "2026-12-29T15:12:40+00:00"
+      "checked_at": "2026-12-29T23:57:23+00:00"
     },
     {
       "store": "Košík",
-      "url": "https://www.kosik.cz/p803200-paprika-zluta-1-ks",
-      "name": "Paprika žlutá, 1 ks",
-      "previous": 15.98,
-      "now": 14.99,
-      "drop_pct": 6.2,
-      "checked_at": "2026-12-29T15:13:16+00:00"
+      "url": "https://www.kosik.cz/p655650-smetanito-syr-na-gril-a-na-panev-jemne-pikantni",
+      "name": "Smetanito Sýr na gril a na pánev  jemně pikantní",
+      "previous": 104.9,
+      "now": 89.9,
+      "drop_pct": 14.3,
+      "checked_at": "2026-12-29T23:57:28+00:00"
     },
     {
       "store": "Košík",
-      "url": "https://www.kosik.cz/p20507-ponnath-libove-parky",
-      "name": "Ponnath Libové párky",
-      "previous": 79.9,
-      "now": 59.93,
-      "drop_pct": 25.0,
-      "checked_at": "2026-12-29T15:16:04+00:00"
+      "url": "https://www.kosik.cz/p793092-smetanito-syr-na-gril-a-na-panev-gyros",
+      "name": "Smetanito Sýr na gril a na pánev gyros",
+      "previous": 104.9,
+      "now": 89.9,
+      "drop_pct": 14.3,
+      "checked_at": "2026-12-29T23:57:39+00:00"
     },
     {
       "store": "Košík",
-      "url": "https://www.kosik.cz/p680992-rabbit-venkovske-prsni-rizky-bez-kuze",
-      "name": "Rabbit Venkovské prsní řízky bez kůže",
-      "previous": 224.92,
-      "now": 209.93,
-      "drop_pct": 6.7,
-      "checked_at": "2026-12-29T15:18:20+00:00"
+      "url": "https://www.kosik.cz/p85297-smetanito-taveny-syr-3-ks",
+      "name": "Smetanito Tavený sýr (3 ks)",
+      "previous": 54.9,
+      "now": 49.9,
+      "drop_pct": 9.1,
+      "checked_at": "2026-12-29T23:57:44+00:00"
     },
     {
       "store": "Košík",
-      "url": "https://www.kosik.cz/p818546-rajcata-ovalna-vanicka",
-      "name": "Rajčata oválná, vanička",
-      "previous": 59.9,
-      "now": 42.9,
-      "drop_pct": 28.4,
-      "checked_at": "2026-12-29T15:19:08+00:00"
+      "url": "https://www.kosik.cz/p304584-syoss-men-intense-power-sampon-pro-muze",
+      "name": "Syoss Men Intense Power šampon pro muže",
+      "previous": 169.9,
+      "now": 129.9,
+      "drop_pct": 23.5,
+      "checked_at": "2026-12-29T23:58:02+00:00"
     },
     {
       "store": "Košík",
-      "url": "https://www.kosik.cz/p797728-rajcata-vanicka",
-      "name": "Rajčata, vanička",
-      "previous": 99.9,
-      "now": 79.9,
-      "drop_pct": 20.0,
-      "checked_at": "2026-12-29T15:19:17+00:00"
+      "url": "https://www.kosik.cz/p78217-banan-1-ks",
+      "name": "Banán, 1 ks",
+      "previous": 5.59,
+      "now": 5.26,
+      "drop_pct": 5.9,
+      "checked_at": "2026-12-30T00:07:16+00:00"
     }
   ],
   "remaining_missing": 15
