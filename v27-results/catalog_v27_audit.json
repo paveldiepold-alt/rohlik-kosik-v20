@@ -15,7 +15,7 @@
   ],
   "unknown_rule_ids": [],
   "schema": "rk-v27-taxonomy-audit",
-  "generated_at": "2026-12-30T21:18:53+00:00",
+  "generated_at": "2026-12-31T06:46:49+00:00",
   "source_generated_at": "2026-10-21T14:12:55+00:00",
   "products_before": 1090,
   "products_after": 1090,
@@ -38,8 +38,8 @@
   "products_with_merchant_category_but_rule_mismatch": 41,
   "price_diagnostics": {
     "ok": 1075,
-    "blocked_http": 1,
-    "price_read_unverified": 14
+    "blocked_http": 2,
+    "price_read_unverified": 13
   },
   "price_by_shop": {
     "Košík": {
@@ -56,8 +56,8 @@
       "missing": 15,
       "diagnostics": {
         "ok": 519,
-        "blocked_http": 1,
-        "price_read_unverified": 14
+        "blocked_http": 2,
+        "price_read_unverified": 13
       }
     }
   },
