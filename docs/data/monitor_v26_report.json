@@ -1,39 +1,219 @@
 {
   "schema": "rk-user-monitor-v26",
-  "at": "2026-12-31T15:02:46+00:00",
+  "at": "2027-01-01T00:09:34+00:00",
   "processed": 557,
-  "updated_prices": 407,
+  "updated_prices": 396,
   "requested": 1090,
   "blocked_stores": [
     "Rohlík"
   ],
   "statuses": {
     "Rohlík|http_error": 1,
-    "Košík|ok": 407,
-    "Košík|price_unverified": 124,
+    "Košík|ok": 396,
+    "Košík|price_unverified": 135,
     "Košík|http_error": 25
   },
-  "last_price_monitor_at": "2026-12-31T15:02:46+00:00",
+  "last_price_monitor_at": "2027-01-01T00:09:34+00:00",
   "checked_last_6h": 557,
-  "verified_price_last_6h": 407,
+  "verified_price_last_6h": 396,
   "new_drops": [
     {
       "store": "Košík",
-      "url": "https://www.kosik.cz/p625939-vodnanske-kure-kureci-prsni-rizky",
-      "name": "Vodňanské Kuře Kuřecí prsní řízky",
-      "previous": 124.75,
-      "now": 87.32,
-      "drop_pct": 30.0,
-      "checked_at": "2026-12-31T14:52:16+00:00"
+      "url": "https://www.kosik.cz/p717960-harmony-kuchynske-uterky-everyday-family-mono-1-role",
+      "name": "Harmony Kuchyňské utěrky EveryDay Family Mono, 1 role",
+      "previous": 69.9,
+      "now": 54.9,
+      "drop_pct": 21.5,
+      "checked_at": "2026-12-31T23:33:07+00:00"
     },
     {
       "store": "Košík",
-      "url": "https://www.kosik.cz/p545786-authentic-farmarska-kureci-stehna",
-      "name": "Authentic Farmářská kuřecí stehna",
-      "previous": 160.93,
-      "now": 104.6,
-      "drop_pct": 35.0,
-      "checked_at": "2026-12-31T14:57:45+00:00"
+      "url": "https://www.kosik.cz/p171496-harmony-kuchynske-uterky-everyday-family-2vrstve-4-role",
+      "name": "Harmony Kuchyňské utěrky EveryDay family 2vrstvé, 4 role",
+      "previous": 69.9,
+      "now": 54.9,
+      "drop_pct": 21.5,
+      "checked_at": "2026-12-31T23:33:12+00:00"
+    },
+    {
+      "store": "Košík",
+      "url": "https://www.kosik.cz/p818740-madeta-protein-eidam-platky",
+      "name": "Madeta Protein Eidam plátky",
+      "previous": 36.9,
+      "now": 26.9,
+      "drop_pct": 27.1,
+      "checked_at": "2026-12-31T23:42:15+00:00"
+    },
+    {
+      "store": "Košík",
+      "url": "https://www.kosik.cz/p818738-madeta-protein-madeland-platky",
+      "name": "Madeta Protein Madeland plátky",
+      "previous": 36.9,
+      "now": 32.9,
+      "drop_pct": 10.8,
+      "checked_at": "2026-12-31T23:42:20+00:00"
+    },
+    {
+      "store": "Košík",
+      "url": "https://www.kosik.cz/p803200-paprika-zluta-1-ks",
+      "name": "Paprika žlutá, 1 ks",
+      "previous": 22.98,
+      "now": 20.98,
+      "drop_pct": 8.7,
+      "checked_at": "2026-12-31T23:46:26+00:00"
+    },
+    {
+      "store": "Košík",
+      "url": "https://www.kosik.cz/p821566-silan-aromatherapy-cape-town-koncentrovany-avivazni-pripravek-2772ml",
+      "name": "Silan Aromatherapy Cape Town koncentrovaný avivážní přípravek 2772ml",
+      "previous": 219.0,
+      "now": 189.9,
+      "drop_pct": 13.3,
+      "checked_at": "2026-12-31T23:55:13+00:00"
+    },
+    {
+      "store": "Košík",
+      "url": "https://www.kosik.cz/p770638-silan-aromatherapy-dreamy-lotus-avivaz-1-100-ml",
+      "name": "Silan Aromatherapy Dreamy Lotus aviváž, 1 100 ml",
+      "previous": 119.9,
+      "now": 104.9,
+      "drop_pct": 12.5,
+      "checked_at": "2026-12-31T23:55:18+00:00"
+    },
+    {
+      "store": "Košík",
+      "url": "https://www.kosik.cz/p770636-silan-aromatherapy-magic-magnolia-avivaz-1-100-ml",
+      "name": "Silan Aromatherapy Magic Magnolia aviváž, 1 100 ml",
+      "previous": 119.9,
+      "now": 104.9,
+      "drop_pct": 12.5,
+      "checked_at": "2026-12-31T23:55:22+00:00"
+    },
+    {
+      "store": "Košík",
+      "url": "https://www.kosik.cz/p821704-silan-aromatherapy-marrakesh-avivaz-2772-ml",
+      "name": "Silan Aromatherapy Marrakesh aviváž (2772 ml)",
+      "previous": 219.0,
+      "now": 189.9,
+      "drop_pct": 13.3,
+      "checked_at": "2026-12-31T23:55:27+00:00"
+    },
+    {
+      "store": "Košík",
+      "url": "https://www.kosik.cz/p770642-silan-aromatherapy-relaxing-maldives-avivaz-1-100-ml",
+      "name": "Silan Aromatherapy Relaxing Maldives aviváž, 1 100 ml",
+      "previous": 119.9,
+      "now": 104.9,
+      "drop_pct": 12.5,
+      "checked_at": "2026-12-31T23:55:31+00:00"
+    },
+    {
+      "store": "Košík",
+      "url": "https://www.kosik.cz/p821700-silan-aromatherapy-tokyo-avivaz-2772-ml",
+      "name": "Silan Aromatherapy Tokyo aviváž (2772 ml)",
+      "previous": 219.0,
+      "now": 189.9,
+      "drop_pct": 13.3,
+      "checked_at": "2026-12-31T23:55:36+00:00"
+    },
+    {
+      "store": "Košík",
+      "url": "https://www.kosik.cz/p735976-silan-avivaz-aromatherapy-dreamy-lotus-2-772l",
+      "name": "Silan Aviváž Aromatherapy Dreamy Lotus 2,772l",
+      "previous": 199.9,
+      "now": 189.9,
+      "drop_pct": 5.0,
+      "checked_at": "2026-12-31T23:55:40+00:00"
+    },
+    {
+      "store": "Košík",
+      "url": "https://www.kosik.cz/p735980-silan-avivaz-aromatherapy-fascinating-frangipani-2-7l",
+      "name": "Silan Aviváž Aromatherapy Fascinating Frangipani 2,7l",
+      "previous": 199.9,
+      "now": 189.9,
+      "drop_pct": 5.0,
+      "checked_at": "2026-12-31T23:55:45+00:00"
+    },
+    {
+      "store": "Košík",
+      "url": "https://www.kosik.cz/p770652-silan-fresh-sky-avivaz-1408-ml",
+      "name": "Silan Fresh Sky aviváž, 1408 ml",
+      "previous": 119.9,
+      "now": 104.9,
+      "drop_pct": 12.5,
+      "checked_at": "2026-12-31T23:56:07+00:00"
+    },
+    {
+      "store": "Košík",
+      "url": "https://www.kosik.cz/p770656-silan-sensitive-baby-avivaz-1408-ml",
+      "name": "Silan Sensitive & Baby aviváž, 1408 ml",
+      "previous": 119.9,
+      "now": 104.9,
+      "drop_pct": 12.5,
+      "checked_at": "2026-12-31T23:56:12+00:00"
+    },
+    {
+      "store": "Košík",
+      "url": "https://www.kosik.cz/p770654-silan-spring-lavender-avivaz-1-408-ml",
+      "name": "Silan Spring Lavender aviváž, 1 408 ml",
+      "previous": 119.9,
+      "now": 104.9,
+      "drop_pct": 12.5,
+      "checked_at": "2026-12-31T23:56:16+00:00"
+    },
+    {
+      "store": "Košík",
+      "url": "https://www.kosik.cz/p450380-zewa-deluxe-delicate-care-toaletni-papir-3vrstvy-24-roli",
+      "name": "Zewa Deluxe Delicate Care toaletní papír 3vrstvý, 24 rolí",
+      "previous": 429.0,
+      "now": 249.0,
+      "drop_pct": 42.0,
+      "checked_at": "2027-01-01T00:00:11+00:00"
+    },
+    {
+      "store": "Košík",
+      "url": "https://www.kosik.cz/p718434-avokado-hass-ready-to-eat-2-ks",
+      "name": "Avokádo Hass \"Ready to Eat\", 2 ks",
+      "previous": 44.9,
+      "now": 38.0,
+      "drop_pct": 15.4,
+      "checked_at": "2027-01-01T00:04:53+00:00"
+    },
+    {
+      "store": "Košík",
+      "url": "https://www.kosik.cz/p821564-bref-auto-active-gel-blooming-fresh-wc-cistic",
+      "name": "Bref Auto Active Gel Blooming Fresh WC čistič",
+      "previous": 89.9,
+      "now": 74.9,
+      "drop_pct": 16.7,
+      "checked_at": "2027-01-01T00:06:43+00:00"
+    },
+    {
+      "store": "Košík",
+      "url": "https://www.kosik.cz/p818736-bref-power-active-gel-lemon-wc-cistic",
+      "name": "Bref Power Active Gel Lemon WC čistič",
+      "previous": 69.9,
+      "now": 64.9,
+      "drop_pct": 7.2,
+      "checked_at": "2027-01-01T00:07:15+00:00"
+    },
+    {
+      "store": "Košík",
+      "url": "https://www.kosik.cz/p821458-bref-power-aktiv-gel-flower",
+      "name": "Bref Power Aktiv Gel Flower",
+      "previous": 69.9,
+      "now": 64.9,
+      "drop_pct": 7.2,
+      "checked_at": "2027-01-01T00:07:28+00:00"
+    },
+    {
+      "store": "Košík",
+      "url": "https://www.kosik.cz/p821476-bref-power-aktiv-gel-ocean",
+      "name": "Bref Power Aktiv Gel Ocean",
+      "previous": 69.9,
+      "now": 64.9,
+      "drop_pct": 7.2,
+      "checked_at": "2027-01-01T00:07:33+00:00"
     }
   ],
   "remaining_missing": 15
