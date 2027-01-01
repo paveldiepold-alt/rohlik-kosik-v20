@@ -1,39 +1,49 @@
 {
   "schema": "rk-user-monitor-v26",
-  "at": "2027-01-01T07:20:41+00:00",
+  "at": "2027-01-01T20:27:13+00:00",
   "processed": 557,
-  "updated_prices": 396,
+  "updated_prices": 393,
   "requested": 1090,
   "blocked_stores": [
     "Rohlík"
   ],
   "statuses": {
     "Rohlík|http_error": 1,
-    "Košík|ok": 396,
-    "Košík|price_unverified": 135,
+    "Košík|title_mismatch": 1,
+    "Košík|ok": 393,
+    "Košík|price_unverified": 137,
     "Košík|http_error": 25
   },
-  "last_price_monitor_at": "2027-01-01T07:20:41+00:00",
+  "last_price_monitor_at": "2027-01-01T20:27:13+00:00",
   "checked_last_6h": 557,
-  "verified_price_last_6h": 396,
+  "verified_price_last_6h": 393,
   "new_drops": [
     {
       "store": "Košík",
-      "url": "https://www.kosik.cz/p805304-paprika-cervena-kapie-1-ks",
-      "name": "Paprika červená kapie, 1 ks",
-      "previous": 11.39,
-      "now": 10.44,
-      "drop_pct": 8.3,
-      "checked_at": "2027-01-01T06:57:25+00:00"
+      "url": "https://www.kosik.cz/p819094-metro-chef-mrkev-karotka-prana-1-ks",
+      "name": "Metro Chef Mrkev karotka praná, 1 ks",
+      "previous": 3.49,
+      "now": 3.24,
+      "drop_pct": 7.2,
+      "checked_at": "2027-01-01T20:00:29+00:00"
     },
     {
       "store": "Košík",
-      "url": "https://www.kosik.cz/p78217-banan-1-ks",
-      "name": "Banán, 1 ks",
-      "previous": 7.98,
-      "now": 7.18,
-      "drop_pct": 10.0,
-      "checked_at": "2027-01-01T07:17:42+00:00"
+      "url": "https://www.kosik.cz/p429165-authentic-veprova-krkovice-bez-kosti",
+      "name": "Authentic Vepřová krkovice bez kosti​",
+      "previous": 288.49,
+      "now": 201.94,
+      "drop_pct": 30.0,
+      "checked_at": "2027-01-01T20:22:25+00:00"
+    },
+    {
+      "store": "Košík",
+      "url": "https://www.kosik.cz/p97207-chodura-videnske-parky-se-syrem-80-masa",
+      "name": "Chodura Vídeňské párky se sýrem (80% masa)",
+      "previous": 99.9,
+      "now": 69.93,
+      "drop_pct": 30.0,
+      "checked_at": "2027-01-01T20:27:08+00:00"
     }
   ],
   "remaining_missing": 15
